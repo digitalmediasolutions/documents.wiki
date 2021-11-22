@@ -1,1 +1,1 @@
-* Organization Register [https://github.com/digitalmediasolutions/documents/wiki/Organization-Register](https://github.com/digitalmediasolutions/documents/wiki/Organization-Register)
+* [Organization Register](https://github.com/digitalmediasolutions/documents/wiki/Organization-Register)
