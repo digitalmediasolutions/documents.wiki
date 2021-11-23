@@ -1,4 +1,4 @@
-* [People](https://github.com/digitalmediasolutions/documents/wiki/People)
+*[People](https://github.com/digitalmediasolutions/documents/wiki/People)
   * [People Business Logic & rules](https://github.com/digitalmediasolutions/documents/wiki/People-Business-Logic-&-rules)
   * [People registration](https://github.com/digitalmediasolutions/documents/wiki/People-registration)
   * [Admin add people](https://github.com/digitalmediasolutions/documents/wiki/Admin-add-people)
@@ -20,7 +20,7 @@
   * [Attendee Types](https://github.com/digitalmediasolutions/documents/wiki/Attendee-Types)
   * [Type & Tag based controls](https://github.com/digitalmediasolutions/documents/wiki/Type-&-Tag-based-controls)
 
-* [User Dashboard](https://github.com/digitalmediasolutions/documents/wiki/User-Dashboard)
+*[User Dashboard](https://github.com/digitalmediasolutions/documents/wiki/User-Dashboard)
   * [User Business Logic & rules](https://github.com/digitalmediasolutions/documents/wiki/User-Business-Logic-&-rules)
   * [Log In Process](https://github.com/digitalmediasolutions/documents/wiki/Log-In-Process)
   * [Create New Account](https://github.com/digitalmediasolutions/documents/wiki/Create-New-Account)
