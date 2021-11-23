@@ -1,0 +1,6 @@
+*[Organization Register](https://github.com/digitalmediasolutions/documents/wiki/Organization-Register)
+  * [Organiser Registration](https://github.com/digitalmediasolutions/documents/wiki/Organiser-Registration)
+  * [Business Rules and Logics](https://github.com/digitalmediasolutions/documents/wiki/Business-Rules-and-Logics)
+  * [Organiser Packages](https://github.com/digitalmediasolutions/documents/wiki/Organiser-Packages)
+  * [Organiser Basic Package](https://github.com/digitalmediasolutions/documents/wiki/Organiser-Basic-Package)
+  * [Organizer Package Upgrade](https://github.com/digitalmediasolutions/documents/wiki/Organizer-Package-Upgrade)
