@@ -44,4 +44,7 @@
   * [Recommended Section](https://github.com/digitalmediasolutions/documents/wiki/Recommended-Section)
   * [Profile Tab Business Information](https://github.com/digitalmediasolutions/documents/wiki/Profile-Tab-Business-Information)
   * [Profile Tab Personal Information](https://github.com/digitalmediasolutions/documents/wiki/Profile-Tab-Personal-Information)
-  
+  * [Profile Tab Engagement](https://github.com/digitalmediasolutions/documents/wiki/Profile-Tab-Engagement)
+  * [Profile Section Similar Visitors](https://github.com/digitalmediasolutions/documents/wiki/Profile-Section-Similar-Visitors)
+  * [Profile Banner & Card Standards](https://github.com/digitalmediasolutions/documents/wiki/Profile-Banner-&-Card-Standards)
+  * [Invitation Status](https://github.com/digitalmediasolutions/documents/wiki/Invitation-Status)
