@@ -24,7 +24,7 @@
   * [Payment Failed & Deactivate Accounts Activation](https://github.com/digitalmediasolutions/documents/wiki/Payment-Failed-&-Deactivate-Accounts-Activation)
   * [Account Ownership Transfer](https://github.com/digitalmediasolutions/documents/wiki/Account-Ownership-Transfer)
 
-* [System](https://github.com/digitalmediasolutions/documents/wiki/System)
+*[System](https://github.com/digitalmediasolutions/documents/wiki/System)
   * [System Notifications](https://github.com/digitalmediasolutions/documents/wiki/System-Notifications)
   * [Email Notifications](https://github.com/digitalmediasolutions/documents/wiki/Email-Notifications)
   * [UI libraries and dependencies](https://github.com/digitalmediasolutions/documents/wiki/UI-libraries-and-dependencies)
