@@ -1,4 +1,4 @@
-*[Posts Business Logic & rules](https://github.com/digitalmediasolutions/documents/wiki/Posts-Business-Logic-&-rules)
+  * [Posts Business Logic & rules](https://github.com/digitalmediasolutions/documents/wiki/Posts-Business-Logic-&-rules)
   * [Post Format](https://github.com/digitalmediasolutions/documents/wiki/Post-Format)
   * [Text posts](https://github.com/digitalmediasolutions/documents/wiki/Text-posts)
   * [Image Posts](https://github.com/digitalmediasolutions/documents/wiki/Image-Posts)
