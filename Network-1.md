@@ -49,6 +49,6 @@
   * [Profile Banner & Card Standards](https://github.com/digitalmediasolutions/documents/wiki/Profile-Banner-&-Card-Standards)
   * [Invitation Status](https://github.com/digitalmediasolutions/documents/wiki/Invitation-Status)
 
-* [Business](https://github.com/digitalmediasolutions/documents/wiki/Business)
+*[Business](https://github.com/digitalmediasolutions/documents/wiki/Business)
   * [Business Logic and rules](https://github.com/digitalmediasolutions/documents/wiki/Business-Logic)
   * [Business Registration](https://github.com/digitalmediasolutions/documents/wiki/Business-Registration)
