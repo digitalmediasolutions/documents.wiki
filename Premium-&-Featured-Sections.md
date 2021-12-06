@@ -1,1 +1,3 @@
-this is under account > Event
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/events/oR1M6g62zj/expo | --- | -this functionality allows the  Organizer to showcase their exhibitors on the premium and featured section on the homepage of the event dashboard. Organizer can decide by choosing under the admin panel Event > Manage > Online > Exhibitors > Edit the exhibitor and tick the Featured and premium box. | Once the exhibitor is selected to be showcased as premium or featured, their exhibitor card will appear on the homepage section. Note that in order to appear the Premium and Featured exhibitor section on the homepage it should be added or setup under Website > Homepage at the admin panel | --- |
