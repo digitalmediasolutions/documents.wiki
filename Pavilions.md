@@ -7,7 +7,4 @@
 | --- | --- | - Organizer can set as well a pavilion owner and the participants under that pavilion | - Only exhibitor can be added as pavilion owner, On the dropdown it should be company name and not contact persons name | --- |
 | --- | --- | --- | Once an exhibitor is selected as pavilion owner, On the exhibitor my profile at the event dashboard, the Exhibitor will have an extra tab called "Pavilions"  | --- |
 | --- | --- | --- | This exhibitor can able to manage the pavilion page as the owner | --- |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
+| --- | --- | - Add logo and cover image to brand the pavilion | - logo should appear on the admin panel pavilion list. As well the logo and cover image should appear on the event dashboard pavilion section | --- |
