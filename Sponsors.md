@@ -1,3 +1,5 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
 | https://app.o2o.com/events/oR1M6g62zj/sponsors | --- | - Organizer can add their sponsor on the admin panel, just go to Event > Manage > Online > sponsors | - Once on the sponsor page, it should showcase the sponsor logo added, name of the sponsor and the URL added. | --- |
+| --- | --- | - to add new sponsor click add sponsors, fill up those necessary fields | - All the details added will be shown on the event dashboard homepage. Note that in order to appear the sponsor section on the homepage it should be added or setup under Website > Homepage at the admin panel | --- | 
+| --- | --- | - add the image and as well select the type of sponsor then save | - added logo should appear on the sponsor list at the admin panel and should appear as well on the homepage of event dashboard sponsor section. It should showcase as well the proper sponsor type selected | --- | 
