@@ -1,1 +1,3 @@
-this is under account > Event
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/events/oR1M6g62zj/pavilions | --- | - Pavilions are group of exhibitors that will be participating on the event. To see the pavilion page go to Go to Event > Manage > Online > Pavilion | - Pavilion page should show all the pavilion added. on the list it should show as well the logo, title and the description | --- |
