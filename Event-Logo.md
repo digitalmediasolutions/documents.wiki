@@ -1,1 +1,3 @@
-this is under account > Event Branding
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/events/oR1M6g62zj/edit | --- | Organizer can add their Event Logo at Event Manage > Setup > Marketing. Advisable logo is 1:1 ratio but image can be cropped as free option | Added logo will appear on the event dashboard at the top border, side menu, log in page and creating account form.  | --- |
