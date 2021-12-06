@@ -6,3 +6,5 @@
 | --- | --- | - on Purpose: | - Process should be applied on the form once one of them is selected | --- |
 | --- | --- | Normal Registration - This is for the normal users process, once someone register they will be having an account and login to the event directly | --- | --- |
 | --- | --- | Lead - This process of registration is use to gather leads only, once someone register their acct will not be active automatically | --- | --- |
+| --- | --- |  - Admin approval - Once enabled, the registered users needs to be activated by the admin panel. if disabled all the user who registered will be auto approve or active | - the proper process should be followed once the feature is enabled and disabled | --- |
+| --- | --- | - Notify Email To The Organizer - Once enabled, email added will be notified when someone do a registration | - Once enabled, added email should be notified when someone registered on the form | --- |
