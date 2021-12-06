@@ -1,1 +1,3 @@
-this is under account > Forms
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/events/oR1M6g62zj/forms | --- | -On each event we have only 2 default forms which is the exhibitor and visitor registration forms | - Once go on this page those 2 default form will appear. it will showcase the Form name and the link. Once the link is clicked, it should open the form which was configure and can able to use to filled up and register a user acct. | --- |
