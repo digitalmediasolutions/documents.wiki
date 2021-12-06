@@ -1,1 +1,3 @@
-this is under account > Conference
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/conference | --- | Live session will be played on the event dashboard using the embedded code that is attached on the admin panel. the viewers or audience is based as well on the settings we have add on the admin panel | once the session is live, users can able to watch it from event dashboard, it will appear also on the pop up and on the full view page of the session | --- |
