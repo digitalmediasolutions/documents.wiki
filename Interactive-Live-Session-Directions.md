@@ -1,1 +1,3 @@
-this is under account > Conference
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/session/4R75PaVXYr | --- | If the session is live, Users can able to join the interactive session if the o2omeet integration is enabled on the admin panel. and also when the live session is streamed by o2o meet. User needs only to press the "Join interactive session" button on the live session screen | Once the user click the button they will be redirected to o2o meet to watch and join the interactive session | --- |
