@@ -1,1 +1,3 @@
-this is under account > Forms
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- |
+| https://app.o2o.com/events/oR1M6g62zj/forms/JlkPqJZEa4/edit | --- | - Exhibitor registration are used by the exhibitor to create and account and to register on the event, Organizer can able to edit the content of the default Exhibitor Registration. Name, Description and Custom header text can be editable | - on this page should show the Exhibitor form name, URL, status and the list of forms created | --- |
