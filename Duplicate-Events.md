@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- |
-| --- | --- |  - Organizer can duplicate their events by going on the event > click the 3 dotted action buttons > then click duplicate. | - event will be duplicated with the same details, attendees, exhibitor except for the conference sessions. Once the event is duplicated, the organizer needs to make their events active again and set all those added exhibitors on the active packages.  | --- |
+| https://app.o2o.com/events | --- |  - Organizer can duplicate their events by going on the event > click the 3 dotted action buttons > then click duplicate. | - event will be duplicated with the same details, attendees, exhibitor except for the conference sessions. Once the event is duplicated, the organizer needs to make their events active again and set all those added exhibitors on the active packages.  | --- |
