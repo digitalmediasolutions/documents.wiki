@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/network/people/q5b0mAJ7Mg/edit | --- | All registered visitors details can be viewed in the admin panel by the organizer. go to the visitor acct and click edit. From there all details that the visitor added on the visitor dashboard will be recorded on each designated fields | Once a visitor added or populated details on their account on the event dashboard all fields that have answer will be sync as well on their visitor acct at the admin panel | --- |
