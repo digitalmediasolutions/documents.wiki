@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/register | --- | To create new account. click on the sign in button and click sign up or click register now button on the event dashboard site | Once the user created a new account. an email notification will be sent to them with login credential to sign in with their account. | --- |
