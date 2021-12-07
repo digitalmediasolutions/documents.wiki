@@ -1,1 +1,3 @@
-this is under account > Event Settings Control
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/events/mK67nxAMZz/settings | --- | Go to event manage > settings > look for the Enable Package Payment checkbox, tick to enable untick to disable the feature | if this featured is enabled, package payment or upgrade button will be enabled and will appear on the exhibitors my profile page. from there they can able to upgrade their own package subscription | --- |
