@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/leads/rfqs/new | --- | non login user can still able to send RFQ or request for quotes if the Leads is enable on the admin panel. go to RFQ page, enter the email address > then filled up those necessary fields> click next to continue with the registration process and to send the RFQ to all the exhibitors on the selected categories. | The RFQ of the anonymous user should be received by the exhibitor after registering and the leads should be recorded on the admin panel leads page as an RFQ | --- |
