@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/events/oR1M6g62zj/attendees/q5b0mAJ7Mg | --- | Organizer can add Tags on each visitor under Event manage > People > Attendee > edit the account and add tag on the lower section. | Once tag is added it can be seen only by the organizer on the admin panel and it can be easy for them to filter on the attendee list. Tags should be included as well on the attendee report | --- |
