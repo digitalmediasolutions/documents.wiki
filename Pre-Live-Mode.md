@@ -1,1 +1,3 @@
-this is under account > Event Settings Control
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/events/mK67nxAMZz/settings | --- | Go to event manage > settings > look for the Pre-Live Mode checkbox, tick to enable untick to disable the feature. this is used of some organizer to make their event semi private while they are populating their event. | Once featured is enabled, all side pages will not be viewable and will content section will appear as "Coming soon" | --- |
