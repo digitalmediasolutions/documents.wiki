@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/exhibitor/l74R6vnl42/product/Qp9MOv147a | --- | non login user can still able to send enquiry to a products if the Leads is enable on the admin panel. go to a product, click on the enquiry button > enter the email address > the quantity and the notes, click next to continue with the registration process and to send the enquiry to the exhibitor | The product enquiry of the anonymous user should be received by the exhibitor after registering and the leads should be recorded on the admin panel leads page as an enquiry | --- |
