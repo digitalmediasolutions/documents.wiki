@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/register | --- | One option to add visitor on the event. Users can register on the registration page of event dashboard as a visitor account | Once  the visitor register and finish the submission of the reg form. the visitor account will be listed on the Network > People list. and the user will receive its email credentials and welcome email.  | --- |
