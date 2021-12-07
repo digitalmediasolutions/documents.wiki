@@ -1,1 +1,3 @@
-this is under account > Event Settings Control
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/events/mK67nxAMZz/settings | --- | Go to event manage > settings > look for the Display other event checkbox, tick to enable untick to disable the feature | Once enabled this will showcase an icon on the left side menu on the event dashboard called "other events" this contains all the events that is added on the organizer admin panel accts. disable to remove the page | --- |
