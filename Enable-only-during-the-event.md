@@ -1,1 +1,3 @@
-this is under account > Event Settings Control
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/events/mK67nxAMZz/settings | --- | Go to event manage > settings > look for the Enable only during the event checkbox, tick to enable untick to disable the feature | Once enabled, when users are setting up a meeting, selected date and time will be shown as live events dates and time only. if disabled setting up the meeting can be 24/7  | --- |
