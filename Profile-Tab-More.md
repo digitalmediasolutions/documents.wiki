@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/visitor/q5b0mAJ7Mg | Those information that are added on each row are added or edited by the visitors under their My Profile edit page and on the registration form. Those Added attributes are added by the organizer on the admin panel under Dashboard > Settings > Saved master data > Form Attributes | This can be seen when a logged in user visits a visitor profile. Under More tab this showcase the additional attributes that the organizer have added on the registration form or on the My profile edit page | Those correct added information will be seen on the more tab section | --- |
