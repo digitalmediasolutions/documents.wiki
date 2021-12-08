@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/network/businesses/OE4pE5BlPQ/edit | exhibitor branding they can add is a logo, video/image header banner and video URL. these will appear on exhibitor profile view and on exhibitor card on the event dashboard | exhibitor branding can be added on the admin panel just open the exhibitor account and go on branding tab. Organizer an able to add or edit exhibitor branding on the admin panel. as well exhibitor can add their own branding using their event dashboard under My profile edit, media tab | Once branding or media is added it will be sync on event dashboard or in the admin panel. those branding should appear on event dashboard exhibitor card and exhibitor profile view | --- |
