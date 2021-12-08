@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/visitor/q5b0mAJ7Mg | The visitor that are appearing are mostly smart match by their categories, actions and activity | This can be seen when a logged in user visits a visitor profile. This section showcase those visitors that is similar on the visitor profile that been viewed | Can view the similar visitor card, interact with them and open their profile once clicked | --- |
