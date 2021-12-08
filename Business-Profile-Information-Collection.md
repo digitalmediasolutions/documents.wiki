@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/network/businesses | all the information collected from a users profile on the event dashboard will be recorded on the admin panel | user can populate their account by adding info on their My Profile page | all information that is added from the exhibitor dashboard at the portal will be sync on the admin panel account | --- |
