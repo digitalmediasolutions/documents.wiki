@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/visitor/q5b0mAJ7Mg | information that are showing are mostly enquiries and RFQ's that happened between the viewer and the users profile | This can be seen when a logged in user visits a visitor profile. Under Engagement section, it showcase all the engagement happened between the viewer and the visitor profile | Enquiry and RFQ interaction will be shown if there is a engagement happens if not the section will not appear | --- |
