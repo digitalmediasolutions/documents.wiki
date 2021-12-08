@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/network/businesses/OE4pE5BlPQ/edit | Those profile fields are populated from the event dashboard or via manual exhibitor adding | once the business or exhibitor is added on the business page list. organizer can able to view their details, just look for the exhibitor > click the 3 dotted action button > Edit Profile tab contains all the basic information of the account | All information added by the exhibitor on the event dashboard should sync on the admin panel and vice versa. Organizer can able to view those info at the admin panel | --- |
