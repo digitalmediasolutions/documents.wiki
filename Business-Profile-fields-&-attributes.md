@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/network/businesses/OE4pE5BlPQ/edit | Those profile fields are populated from the event dashboard or via manual exhibitor adding | Profile page contains the exhibitors main information like their company name, mobile, email address, contact persons name, title, Company description and Categories. these are all fields that are required before they will be part of the event. Also on the same page, Trade information fields are also included | Organizer can view or edit their fields and attributes on their profile. those info should reflect as well on the event dashboard and vice versa | --- |
