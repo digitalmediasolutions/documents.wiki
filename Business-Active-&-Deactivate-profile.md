@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/network/businesses | if the profile is deleted it will be still stored on your admin account database. Still the email address cant be used again to register even we deleted the account | go to network > people/business page > look for the account > Click the 3 dotted button > Click Trash to delete or remove the account | the account will be deleted successfully and will be removed on the network list as well on the event dashboard users list | --- |
