@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/invitation | --- | once invitation is sent, receiver can join the event by registering on the form | On the left side menu, on the lower part invitation menu is available, this feature allows the users to invite participants to join the event. All invitation sent will be recorded on the invitation page | --- |
