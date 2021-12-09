@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| --- | When the exhibitor is added as a pavilion owner. the exhibitor can manage their own pavilion. under their exhibitor my profile page it will have an extra tab called pavilion | Go to event manage > online > pavilion > add pavilion. filled up the fields and allocate the exhibitor as pavilion owner | once the exhibitor is added as pavilion owner, they can manage to edit their pavilion page, brand it and add participants | --- |
