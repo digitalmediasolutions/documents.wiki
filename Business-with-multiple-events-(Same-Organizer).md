@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| --- | These are exhibitors that are in one organization and can participate with different event inside one organization only | Exhibitors can be attached by the organizer on each different event under one organization | once exhibitor is added on a specific event, they should be part and listed on their event dashboard and exhibitor list | --- |
