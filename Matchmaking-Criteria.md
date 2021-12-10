@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/network/matchmaking/new | Matchmaking are based on Categories, Users name, Event name, Country, Number of request and User type. These are the options that needs to be filled up in order to start the matchmaking process. once filled up the system will show an exhibitor or visitor based on the fields filtered | go to the admin dashboard > Network> Matchmaking > Create matchmaking, fill up the given fields > Find > tick the result users and save | The system will provide the perfect result when the criteria are filled up or answered. the user data will show should be only data that belongs to the organizations data | --- |
