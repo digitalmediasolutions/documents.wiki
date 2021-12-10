@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/network/settings | If the "Hide Social Media Information" was ticked or enabled social media icons will be hidden on the visitor and exhibitors profile view. if disable or unticked it will be visible on both users profile | Go to admin panel dashboard > Network > Settings | The setting will reflect on exhibitor and visitors profile view at the event dashboard | --- |
