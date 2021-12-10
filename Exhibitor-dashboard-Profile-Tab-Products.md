@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/exhibitor/wvbjJvjKbn/products | this tab showcase the exhibitors uploaded product. the products are appearing randomly. click the See all text button to view all the exhibitors product | Exhibitor products can be added on the left side menu "Products". this menu only appears if the exhibitor is logged in | Viewer can see all the exhibitor product, view them in full view or send enquiry | --- |
