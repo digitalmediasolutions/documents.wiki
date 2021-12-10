@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/me/ | inside the exhibitor control panel, New leads section is a brief summary of the exhibitors enquiry received and RFQ | these are generated when an exhibitor received an RFQ or enquiry from a buyers | Exhibitor can able to view those leads and able to respond to them | --- |
