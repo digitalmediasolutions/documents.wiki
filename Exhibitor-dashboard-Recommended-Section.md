@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/visitors/recommended | This section is populated only if the Organizer did a successful Manual Matchmaking from the admin panel | This section frequently seen on the Exhibitor/visitor list page on the event dashboard. this tab is populated by manual matchmaking  or organizers matchmaking on the admin panel under network > matchmaking. | Those users that been match manually by the organizer will received a notification email and they will see those match make user on the recommended tab at the visitor/exhibitor list page in the event dashboard | --- |
