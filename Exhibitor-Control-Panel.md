@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/me/ | this page showcases a quick summary of the exhibitor action on the event. it will contain the activity log and also the leads that was collected thru enquiry and RFQs. on this page you will see as well the prospects and potential recommended buyers on your company | Once logged in as a exhibitor, on the homepage header banner click the Exhibitor control panel to open the page. | exhibitor should see new leads, smart matched visitor, prospects, and event feeds on the bottom part of the page. as well the Activity log on who viewed your profile, products and download your brochures | --- |
