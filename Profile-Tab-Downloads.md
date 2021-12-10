@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/exhibitor/wvbjJvjKbn/downloads | this tab showcase all those brochures or catalogs the exhibitor added. the brochure count will depend as well on the package that the exhibitor subscribed | exhibitor brochure or catalogs can be added under My profile edit > Media tab > Docs > drop the file from your devise or choose by clicking the text button. This has a maximum of less than 15mb file | Viewers should see and can download the catalogs or brochure at the downloads tab | --- |
