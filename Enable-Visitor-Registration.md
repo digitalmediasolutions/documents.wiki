@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/network/settings | under registration, when the "Enable Visitor Registration" is ticked, visitor registration option will appear on the event dashboard registration page. if disable or unticked it will be for exhibitor registration only. but if both option is disable. Registration page will be disable as well | Go to admin panel dashboard > Network > Settings | Visitor option will appear on the event registration page and potential users can register as a visitor on the event dashboard | --- |
