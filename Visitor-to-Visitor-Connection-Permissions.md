@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/network/settings | if enable or ticked the organizer is allowing visitor to visitor sending of connections | Go to admin panel dashboard > Network > Settings | if enabled connection will happen between visitor to visitor, if disable connection will not be allowed between the  visitor to visitor | --- |
