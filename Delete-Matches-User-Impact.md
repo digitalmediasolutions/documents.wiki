@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/network/matchmaking | Visitors or buyers can be deleted 1 by 1 on the matchmake created. once the buyer was deleted it will be removed on the recommended list of the exhibitors profile | go to the admin panel dashboard > network > Matchmaking > choose for the matchmaking to remove > click on the visitor icon and click the trash icon besides it | "Successfully deleted." will appear once admin deletes the user. the users should be removed on the list as well on the recommended sections of the exhibitors profile on event dashboard | --- |
