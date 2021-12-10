@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/network/settings | Under visibility, if Exhibitor to Exhibitor is enabled or ticked, the visibility of exhibitor to exhibitor will be allowed on the event dashboard. if disable or unticked, all related visibility area between exhibitor to exhibitor will not be shown on the event dashboard | Go to admin panel dashboard > Network > Settings | Exhibitor can view their co exhibitors profile on the event dashboard | --- |
