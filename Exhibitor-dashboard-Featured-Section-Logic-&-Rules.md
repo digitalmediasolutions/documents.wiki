@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/exhibitors/featured | This feature is used to promote an exhibitor on the homepage and on the exhibitor dashboard | feature exhibitor are seen on the homepage section and inside the exhibitor list on the event dashboard. Organizers are the one who is setting up who's exhibitor belong the the featured section. On the admin panel > Event manage > Online > Exhibitors > Edit/Add Exhibitors > Tick the  Featured checkbox to display the exhibitor on the Featured exhibitor sections | Once the exhibitors featured checkbox was ticked  by the organizer on the admin panel, the exhibitor will appear on the featured exhibitor section | --- |
