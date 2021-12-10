@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/exhibitor/wvbjJvjKbn/videos | This tab showcase those exhibitor added videos. the videos count will depends on the package of the exhibitor that they subscribed | exhibitor profile videos can be added under My profile edit > Media tab > Videos > add only the video link or URL. Also recommended URL are from youtube or vimeo | Viewers should see all the videos that the exhibitor added | --- |
