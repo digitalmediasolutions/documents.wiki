@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/exhibitor/wvbjJvjKbn | This feature allows the exhibitor to add a recorded video that will be played live on a certain time. This will appear on the overview tab beside the description section | Live videos can be added under My profile edit > Media > Videos > Featured videos > Add the video URL and choose the date and time when will be the live playing will happened | --- | --- |
