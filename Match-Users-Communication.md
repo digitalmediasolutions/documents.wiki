@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/network/matchmaking/new | Once the users are matchmake, they will be notified by the system thru email | once matchmaking is saved the system will send the participants an email notification | Users should received a matchmaking email notification and those recommended users will be seen on recommended sections on event dashboard | --- |
