@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/network/settings | Under visibility, if Visitor to Visitor is enabled or ticked, the visibility of Visitor to Visitor will be allowed on the event dashboard. if disable or unticked, all related visibility area between Visitor to Visitor will not be shown on the event dashboard | Go to admin panel dashboard > Network > Settings | visitor can view their co visitors profile on the event dashboard | --- |
