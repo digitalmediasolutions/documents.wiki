@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/visitors/smart | Mostly the AI Matchmaking happens when both users have category relevance and action base relevance. The Section will only appear on the homepage if the organizer will set it up on the admin panel under website > Homepage | This section is showcasing those visitors that are AI matched by our system, It can be found on the event dashboard homepage and on the Visitor list page | Exhibitor should see the visitors that are matched by the ai system of the event dashboard page | --- |
