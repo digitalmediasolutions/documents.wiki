@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/exhibitor/wvbjJvjKbn | This exhibitor feed can be seen under overview tab, These are feed or post created by the exhibitor to showcase an update of their company, this can be a video, image or a text |  Post added can be seen on the left side menu once login as an exhibitor on the lower part of the menu. | Viewer can able to see all the post the exhibitor added on their profile under overview tab | --- |
