@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/exhibitor/wvbjJvjKbn | this tab showcase the exhibitor description and also the Post section of the exhibitor profile | exhibitor description can be added under My profile edit > Company profile tab > edit/add Description field. Also the Post added can be seen on the left side menu once login as an exhibitor on the lower part of the menu | Viewer can able to see all the correct description added and post that the exhibitor added on their profile | --- |
