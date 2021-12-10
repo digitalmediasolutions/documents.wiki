@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/me/ | This section will appear only if the organizer allowed the visibility and interaction between exhibitor to exhibitors end | this section can be seen inside the exhibitor control panel on the below part. Exhibitor settings are done by the organizer from the admin panel | the Exhibitor can able to view the exhibitors details and interact with them | --- |
