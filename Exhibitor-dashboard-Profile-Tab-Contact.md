@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/exhibitor/wvbjJvjKbn/contact | this tab showcase the exhibitor contact information, trade information, social media icons and team members | Those exhibitor details can be added under My profile edit > and look for each tab  to fill up the correct fields for each sections | Viewer can able to see all the correct description added and post that the exhibitor added on their profile | --- |
