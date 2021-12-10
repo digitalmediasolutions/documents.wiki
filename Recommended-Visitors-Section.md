@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/me/ | This section showcase the Recommended visitors by the organizer or the manual matchmaking of organizers. this is done by the organizer on matchmaking feature on the admin panel | this will appear on each recommended visitor sections. Organizer can create it from the admin panel under network > Matchmaking page | those matchmaking that the organizer created from the admin panel will received an email notification and will be listed on the recommended visitor/exhibitor page | --- |
