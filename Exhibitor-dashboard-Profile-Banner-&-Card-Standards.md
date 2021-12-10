@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/exhibitors | on visitor doesn't have profile banner, but we do have Card standard view. on exhibitor card it is defaultly showing the header banner image/video, logo, Company name, country and state and those engagement buttons | Exhibitor header banner videos / image can be added under My profile edit > Media tab > add/edit digital media banner > choose it form your device then wait to complete the upload. it has only less than 15mb maximum file size. Those information that will appear on the exhibitor card are added as well by the exhibitor on their My edit profile page | Those details that are added on the exhibitor my profile page should show on the exhibitor card on their proper areas | --- |
