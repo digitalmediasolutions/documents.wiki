@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/network/matchmaking | Once the created matchmaking was deleted, all the users under that matchmaking will be remove as well it will be gone on the recommended section list | go to the admin panel dashboard > network > Matchmaking > choose for the matchmaking to remove > click the 3 dotted buttons > then trash | "Successfully deleted." will appear once admin deletes the match make. the matchmake should be removed on the list aswell on the recommended sections of the users profile on event dashboard | --- |
