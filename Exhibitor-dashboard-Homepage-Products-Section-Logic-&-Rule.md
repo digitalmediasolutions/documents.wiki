@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com | This section will only appear if the Organizer added the "Find Product section on the homepage under Admin panel dashboard > Website > Homepage | This section is showcasing products on the homepage section, The products are separated by its categories. Once product is clicked it will be redirected to the full view page of the product | Exhibitors should see the products on the homepage of the event dashboard, and can see the product details and send enquiry once the product is clicked | --- |
