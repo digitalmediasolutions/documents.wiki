@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/exhibitor/wvbjJvjKbn/more | This tab showcase all those additional information that the organizer added to collect for their event. those additional info are added from the admin panel by the organizer. Organizer can also decide if they want to make the information visible on viewers end or exhibitors profile view | Those information under More tab can be filled up under My profile edit > More tab > Edit/add details | User should see only those fields that the organizer allowed to view. | --- |
