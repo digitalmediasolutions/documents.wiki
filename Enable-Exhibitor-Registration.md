@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/network/settings | under registration, when the "Enable Exhibitor Registration" is ticked, exhibitor registration option will appear on the event dashboard registration page. if disable or unticked it defautly only visitor registration will be available | Go to admin panel dashboard > Network > Settings | Exhibitor option will appear on the event registration page and potential users can register as an exhibitor on the event dashboard | --- |
