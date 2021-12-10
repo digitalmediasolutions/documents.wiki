@@ -1,1 +1,3 @@
-this is under account > Network
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/appointments | Once the meeting is created successfully thru the meeting request button/icon, meeting details will be recorded on this page,  Also once the action was done, email notification will be sent to the receiver, also they will receive a notification on their bell notification Icon | On the event dashboard at the left side menu, once the user is signed in, meeting menu will be visible. This showcase all the meetings that are pending, upcoming and past meetings | Logged in User should see all the meetings they've requested and receive on the meeting page | --- |
