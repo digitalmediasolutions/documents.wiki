@@ -23,7 +23,7 @@
   * [User Dashboard all connections](https://github.com/digitalmediasolutions/documents/wiki/User-Dashboard-all-connections)
   * [User Dashboard sent connections](https://github.com/digitalmediasolutions/documents/wiki/User-Dashboard-sent-connections)
   * [User Dashboard blocked connections](https://github.com/digitalmediasolutions/documents/wiki/User-Dashboard-blocked-connections)
-  * [User Dashboard sent connections](https://github.com/digitalmediasolutions/documents/wiki/User-Dashboard-sent-connections)
+
 
 *[Meetings](https://github.com/digitalmediasolutions/documents/wiki/Meetings)
   * [Meetings Business Logic & rules](https://github.com/digitalmediasolutions/documents/wiki/Meetings-Business-Logic-&-rules)
