@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/connections | if the connection is rejected, both users will not able to start interacting with each other (depends on the admin settings). As well if accepted the sender will receive email notification and notification on the bell icon regarding the connection status | to accept the connection click the Reject button on the connection page on each connection card | once rejected. the status of the connection will changed on the connection page, exhibitor/visitor card and account profile. Also an email notification will be sent to the another user. | --- |
