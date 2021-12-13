@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/connections | Connection page on users dashboard showcases 5 tabs which are All connections, Accepted, Received, Sent and block. all these tabs contains all the connections responding status | to view the connection page, logged in to event dashboard, on the left side menu, click connection and it will open the connection page | all connection should be on each tab based on the corresponding status | --- |
