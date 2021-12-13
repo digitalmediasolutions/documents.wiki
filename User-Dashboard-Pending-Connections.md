@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/connections | this will be displayed if the users profile if the connection wasn't have yet confirmed by the users | pending connection can be viewed on the connection page on connection cards | pending connection request of the user is not yet confirmed or accepted by another user | --- |
