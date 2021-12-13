@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/connections | This tab will show all the connection status that are on the users account | to view all connection,  logged in to event dashboard, on the left side menu, click connection and it will open the connection page, click the all connection tab. | All connections status are listed on this tab | --- |
