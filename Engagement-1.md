@@ -21,6 +21,7 @@
   * [Organization Connections Structure](https://github.com/digitalmediasolutions/documents/wiki/Organization-Connections-Structure)
   * [User Dashboard Connection Display List & Tags](https://github.com/digitalmediasolutions/documents/wiki/User-Dashboard-Connection-Display-List-&-Tags)
   * [User Dashboard all connections](https://github.com/digitalmediasolutions/documents/wiki/User-Dashboard-all-connections)
+  * [User Dashboard received connections](https://github.com/digitalmediasolutions/documents/wiki/User-Dashboard-received-connections)
   * [User Dashboard sent connections](https://github.com/digitalmediasolutions/documents/wiki/User-Dashboard-sent-connections)
   * [User Dashboard blocked connections](https://github.com/digitalmediasolutions/documents/wiki/User-Dashboard-blocked-connections)
 
