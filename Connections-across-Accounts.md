@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/ | users account can send connections as long it is allowed on the packages they subscribed or base on the organizers decision | send connection on same process by clicking the connect button on users card or users profile | connection should be sent successfully and received by the receiver with the correct process | --- |
