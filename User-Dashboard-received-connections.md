@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/connections/received | This tab will show all the connections that been received by the user. | to view all connection,  logged in to event dashboard, on the left side menu, click connection and it will open the connection page, click the all received tab | Connections that are received should be listed on this tab | --- |
