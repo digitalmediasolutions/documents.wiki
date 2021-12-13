@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/connections/block | This tab will show all the connections that been blocked by the user. | to view all connection,  logged in to event dashboard, on the left side menu, click connection and it will open the connection page, click the all block tab | Connections that are blocked should be listed on this tab | --- |
