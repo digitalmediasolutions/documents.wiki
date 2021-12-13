@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| --- | Organizers do have the option to control the connection settings on the event dashboard. they can decide to turn on and off the connection feature and who can only receive/sent the connections | Connection settings is located at the Admin panel dashboard > Network > Connection section. from here ticked the connection distribution allowed. if those check box is not ticked. Connection feature will be disable on the event dashboard | Connection settings from the admin panel should be applied on the event dashboard | --- |
