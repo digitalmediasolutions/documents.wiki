@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/ | once the connection setting is done on the admin panel, those users selected can send connection request on each users profile on the event dashboard | to send a connection request, go to an exhibitor/visitor card click the connect button or open their account full view and click the connection icon | if the connection button is click, it should be remove or change its status to pending. Also, Sent connection should be stored on the senders connection page | --- |
