@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/connections | the action depends on the users decision on the connection request | those connections can be seen on connection page at the event dashboard | once the connections are confirmed it will notified sender thru email and notification bell icon of their account | --- |
