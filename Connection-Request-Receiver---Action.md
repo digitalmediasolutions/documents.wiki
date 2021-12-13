@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/ | if the connection is sent. the receiver will received an email notification and notification on the bell icon regarding the connection request. As well the request will be seen on the connection page | To view the receive connection. click the button on the email notification or the notification on the bell icon regarding the received connection or go to the connection page on the left side menu to see all the received connection | user can accept or block the connection request sent by another user. Connection received should be on the connection page. once the receiver make a decision on the request an email notification will be sent on the sender regarding the receivers decision | --- |
