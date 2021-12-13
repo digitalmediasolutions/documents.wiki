@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/connections | these are connections that are blocked by the users. all blocked connections are on the  block tab at the connection page | to block a connection, at the connection cards click the 3 dotted button and click block | user can see the people or user that they blocked | --- |
