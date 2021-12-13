@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/connections | these are connections that are sent by the users. all sent connections are stored on the sent tab on the connection page | to send a connection request, go to an exhibitor/visitor card click the connect button or open their account full view and click the connection icon | All sent connection will be seen on the connection sent tab at the connection page | --- |
