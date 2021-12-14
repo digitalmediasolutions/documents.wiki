@@ -1,1 +1,3 @@
-Manage Schedule
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/ | this button allows to create a schedule when will be the report will be downloaded | click the schedule button on the manage column | once the schedule button is click it will redirect to schedule report page, in which the organizer can set up the download | --- |
