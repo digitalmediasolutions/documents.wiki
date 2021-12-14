@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/appointments | meetings notifications  should received by the users based on the actions on the meeting requested | if the meeting request is sent receiver will received an email and notification bell icon to notify them. if the receiver accept the meeting both participants will received an email notification and notification on the bell icon. if the meeting is rejected, reject email will received by the sender. if the meeting is rescheduled, receiver will received a rescheduled email notification | all meeting actions should have an attached email to it notifying the users | --- |
