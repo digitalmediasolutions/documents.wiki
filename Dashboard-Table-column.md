@@ -1,1 +1,3 @@
-Dashboard Table column
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/ | This table are compose of different columns to separate those basic details of the created report | Columns are compose of checkbox, No., Name, Date and Manage | Organizer can view the correct details under the column accordingly | --- |
