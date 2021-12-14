@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/appointments | the meeting status of each user added on the group will confirm one by one. their status will show on their image icon on the meeting card | if the participants accept the meeting the status will have green check icon. if rejected it will be an x red mark icon | once the user respond on the meeting request that's the only time their status will changed | --- |
