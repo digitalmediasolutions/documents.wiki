@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/appointments | This Action is only available if the user is the sender of the meeting. reschedule button will appear as well if you are the sender. this feature is use if the meeting is rejected or other participants is not available on that period of time. | to reschedule a meeting go to meeting page and go on the meeting card you want to reschedule. click the reschedule button and a pop up will appear. fill up again the fields with the reschedule date and time and click reschedule to save | once the meeting is rescheduled, the receiver will receive again an email notification regarding the reschedule meeting details. if the meeting is rejected status, it will changed to pending again if rescheduled. | --- |
