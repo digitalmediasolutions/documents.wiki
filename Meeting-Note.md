@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/appointments | on creating meeting the initiator can add notes on the pop up. | once the pop up appear on the lower part Note section is there. meeting initiator can add notes on what they will be discussing on the meeting before saving the meeting created | the meeting notes will appear on the meeting card created on the meeting page | --- |
