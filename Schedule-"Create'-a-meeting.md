@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-crm.s3-website-us-east-1.amazonaws.com/ | Organizer can create as well their users meeting on the admin panel using the o2o crm. this will allow the organizer to setup a meeting between their exhibitor and visitor account | Go to admin panel dashboard > on the side menu click the O2O CRM > logged in with your o2o admin credentials > choose the organization and the event > click on the date to schedule a meeting add the participants, set the timing and add the notes | once the users added on the meeting still both or all of them will received a notification email and on their meeting page the organizers created meeting will appear | --- |
