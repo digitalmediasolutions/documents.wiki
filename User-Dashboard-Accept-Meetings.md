@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/appointments | this action can be done by the receiver of the meeting. when the meeting is accepted the pending status will change to confirmed. Once accepted email notification will received by both participants that the meeting is confirmed. (Join button will appear as well for both participants on the day of the meeting) | to confirm a meeting, go to meeting page and look for the meeting you want to accept. click the confirm button. or go to the open the email notification and from there click the confirm button | user should receive the email notification that the meeting is been accepted. Join button should appear as well for both participants on the day of their meeting | --- |
