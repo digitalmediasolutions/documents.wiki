@@ -27,6 +27,7 @@
   * [Analysis](https://github.com/digitalmediasolutions/documents/wiki/Analysis)
   * [Report name](https://github.com/digitalmediasolutions/documents/wiki/Report-name)
   * [Quick Generate](https://github.com/digitalmediasolutions/documents/wiki/Quick-Generate)
+  * [Report Analyzer](https://github.com/digitalmediasolutions/documents/wiki/Report-analyzer)
   * [Magic Link Generate](https://github.com/digitalmediasolutions/documents/wiki/Magic-Link-Generate)
 
 *[Report Analytics](https://github.com/digitalmediasolutions/documents/wiki/Report-Analytics)
