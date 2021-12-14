@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/appointments | the action can be done by the meeting receiver. if the user is not available on that date set, they have an option to reject the meeting. Once the meeting is rejected it will change its status to rejected. as well an email notification will be sent to the sender that the meeting was rejected | to reject a meeting, go to meeting page and look for the meeting you want to accept. click the 3 dotted button and click reject | meeting sender should receive a reject email notification. the meeting status will turn to reject and as well with an x red mark on receivers icon, it's up to the users if they want to reschedule it | --- |
