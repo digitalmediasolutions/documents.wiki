@@ -1,1 +1,3 @@
-Manage Schedule Notification Email
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/create-schedule/61b70bf523b1b705816da544 | this is an optional field where the organizer needs to add an email address to notify for the schedule download | click the schedule button on the manage column > click the date tab > add an email under notification email field | the email added will receive a reminder notification on or before the schedule of the download | --- |
