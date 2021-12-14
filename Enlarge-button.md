@@ -1,1 +1,3 @@
-Enlarge button
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/ | This feature allows the side menu to be hidden and to view an enlarge table column of the reports | on the report dashboard homepage, click the 3 lined icon on the top | it should hide the side menu, once clicked back side menu will appear | --- |
