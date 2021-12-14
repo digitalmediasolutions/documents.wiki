@@ -1,1 +1,3 @@
-New report
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/ | This is a button to generate a new report from the system | Click the New report button and it will redirect to the new report page | Once clicked it will redirect to the new report page, where it can generate new reporting | --- |
