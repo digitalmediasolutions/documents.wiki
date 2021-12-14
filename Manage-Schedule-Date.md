@@ -1,1 +1,3 @@
-Manage Schedule Date
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/create-schedule/61b70bf523b1b705816da544 | under the schedule page, click the date field to select the date and time of the download schedule | click the schedule button on the manage column > click the date tab > Choose the date and time | selected date and time will be save and will be scheduled for the download | --- |
