@@ -10,3 +10,12 @@
   * [Dashboard Table column](https://github.com/digitalmediasolutions/documents/wiki/Dashboard-Table-column)
   * [Dashboard Check box](https://github.com/digitalmediasolutions/documents/wiki/Dashboard-Check-box)
   * [Dashboard Number (No.)](https://github.com/digitalmediasolutions/documents/wiki/Dashboard-Number-(No.))
+  * [Dashboard Name](https://github.com/digitalmediasolutions/documents/wiki/Dashboard-Name)
+  * [Dashboard Date](https://github.com/digitalmediasolutions/documents/wiki/Dashboard-Date)
+  * [Dashboard Manage](https://github.com/digitalmediasolutions/documents/wiki/Dashboard-Manage)
+  * [Manage Generate](https://github.com/digitalmediasolutions/documents/wiki/Manage-Generate)
+  * [Manage Schedule](https://github.com/digitalmediasolutions/documents/wiki/Manage-Schedule)
+  * [Manage Schedule Date](https://github.com/digitalmediasolutions/documents/wiki/Manage-Schedule-Date)
+  * [Manage Schedule Notification Email](https://github.com/digitalmediasolutions/documents/wiki/Manage-Schedule-Notification-Email)
+
+*[New Report 1](https://github.com/digitalmediasolutions/documents/wiki/New-Report-1)
