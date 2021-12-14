@@ -1,1 +1,3 @@
-Quick Generate
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/builder | This is the last step where the created reports can be viewable 1st before it will be downloaded. organizer can able to check if the correct or chosen fields are added from the steps in building the report | click the new report button > go to the event column and select an event > Select datasets > Select the data attributes > Analysis > Quick Generate | Once clicked a viewable format of the report can be seen | --- |
