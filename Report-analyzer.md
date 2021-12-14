@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/builder | This is the pop up once the Quick Generate is clicked. it will show a quick view of the report and contain as well a download button for downloading the report and a search bar to have a quick search of a specific data that you are looking for | click the new report button > go to the event column and select an event > Select datasets > Select the data attributes > Analysis > Quick Generate > Report analyzer pop up | From here, the organizer can able to download the report created and the search bar should find the specific data by typing the keywords only | --- |
