@@ -1,1 +1,3 @@
-Report name
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/builder | This fields needs to be field up to name the report generated. the report name added here will appear on the report dashboard name columns | click the new report button > go to the event column and select an event > Select datasets > Select the data attributes > Analysis > Report name | Report name should be saved based on the name added, as well it will reflect on the report dashboard name column | --- |
