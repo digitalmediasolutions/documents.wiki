@@ -1,1 +1,3 @@
-Dashboard Check box
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/ | this column is use to select a certain reports, also this is use to make a bulk delete or a bulk action on the reports created | tick the checkbox to select the report created, before doing actions | Organizer can select the report by ticking the checkbox | --- |
