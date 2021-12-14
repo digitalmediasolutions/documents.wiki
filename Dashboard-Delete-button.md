@@ -1,1 +1,3 @@
-Dashboard Delete button
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/ | This button is used to delete the created report on the dashboard | check at least one checkbox before clicking the delete button. | Once the delete button is clicked the created report will successfully deleted or removed on the table | --- |
