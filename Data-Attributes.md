@@ -1,1 +1,3 @@
-Data Attributes
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/builder | this column has those Attributes that will be included on the reports the organizer created. it should show data attributes depends on the datasets chosen. this need as well to be selected to build a report | click the new report button > go to the event column and select an event > Select datasets > Select the data attributes. tick those attributes that you want to add on the report | the selected attributes should show on the report once it is ticked | --- |
