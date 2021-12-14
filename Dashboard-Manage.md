@@ -1,1 +1,3 @@
-Dashboard Manage
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/ | This allows the organizer to manage the reports they created. either they can choose to generate again the report  or schedule a download | click your desire option to manage the report | button should be clickable and redirected to the action | --- |
