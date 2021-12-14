@@ -1,1 +1,3 @@
-Manage Report
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/builder | Once the New report button is clicked it will be transferred to the manage report page, where the organizer can create a new report format or data | click the new report button on the report dashboard | When the New report button is click it will redirect on the Manage report page | --- |
