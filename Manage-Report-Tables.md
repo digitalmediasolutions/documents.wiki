@@ -1,1 +1,3 @@
-Manage Report Tables
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/builder | This table is under the report builder which are compose of different columns to separate the steps in creating the new report | Columns are compose of Events, DataSets, Data Attributes and Analysis | each columns should contain its data accordingly | --- |
