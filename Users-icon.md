@@ -1,1 +1,3 @@
-Users icon
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/ | This shows the admin owners name that was log in on the o2o events admin panel | Click the Profile icon and it will show dropdown contains with settings and sign out option | Admin name should appear, profile icon should be clickable as well with the dropdown option | --- |
