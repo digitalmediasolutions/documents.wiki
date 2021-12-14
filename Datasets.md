@@ -1,1 +1,3 @@
-Datasets
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/builder | This column will showcase the reports that can be created, all those data sets have its own data which gathered from the event chosen. this need to be selected to build the report | click the new report button > go to the event column and select an event > Select datasets | this will gather all information under that event depends on the chosen datasets. | --- |
