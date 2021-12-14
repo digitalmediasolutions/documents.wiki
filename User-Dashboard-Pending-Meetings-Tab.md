@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/appointments/pending | this tab will show all the received/sent meetings that are on pending status or havent cofirmed yet by the user | to go on the all meetings tab, logged in to event dashboard, on the left side menu, click meetings and it will open the meeting page, click the pending tab | user should see all their pending meeting appointments | --- |
