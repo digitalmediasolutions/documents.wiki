@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/appointments/history | This tab shows all the meetings that are already have past dates. Once the date and time pass the meeting request will be stored on this tab | to view the history meetings, logged in to your account, go to the meeting page and click the History tab | user should see all their meeting history | --- |
