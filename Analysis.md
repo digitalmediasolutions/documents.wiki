@@ -1,1 +1,3 @@
-Analysis
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/builder | This column show the final step on building the report. it has the final view and even add/edit the report name | click the new report button > go to the event column and select an event > Select datasets > Select the data attributes > Analysis | buttons should be clickable and show its corresponding action, also report name can be edited or added | --- |
