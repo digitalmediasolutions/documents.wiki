@@ -1,1 +1,3 @@
-Dashboard Name
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/ | This showcase the name of the reports that's been created | to add the name of the report, once generating the report add or edit the report name field before downloading or generating | report name added should appear on the Name column | --- |
