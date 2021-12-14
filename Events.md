@@ -1,1 +1,3 @@
-Events
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/builder | This is the 1st step in building a report, Organizer needs to choose an event where will the report will be gathered. All events from the admin organization should appear on this column | click the new report button > go to the event column and select an event | event can be selected and the report created should be gathered from that event | --- |
