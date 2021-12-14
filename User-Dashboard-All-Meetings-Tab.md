@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/appointments | This tab will show all the meetings status what ever their status is, except those already past or outdated meetings | to go on the all meetings tab, logged in to event dashboard, on the left side menu, click meetings and it will open the meeting page, click the all meetings tab | user should see all the meeting appointments they have regardless of the meeting status on this tab | --- |
