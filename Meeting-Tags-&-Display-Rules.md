@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/appointments | meeting tags are depending on the status of the meeting request. pending tag are those meetings that are not yet decided by the user, if the meeting is accepted the tag will change to confirmed and the users profile will have a green check on the senders end. if the meeting is rejected the tag will changed to reject and on the senders end it will have a red x mark on its image icon. Also once the meeting status is changed it will reflect as well under my schedule page calendar | to check the meeting tags go to the meeting page of the event dashboard, the status will depends on the receivers response on the meeting request | once the user responded on the meeting request that's the only time it will change its tags or status | --- |
