@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/appointments | on the day of the meeting confirmed. the Join button will appear on the meeting card. both or all participants should click the Join button to start joining the meeting on the specific time. | Once the button is clicked, it will transfer to our meeting platform called o2o meet. users need to have its microphone and camera on its device. users needs to allow all permission to use their device camera and microphone. once setup it will redirect to your cam and mic settings before joining the meeting. click join meeting and wait for other participants to join | if the join button is clicked, participants can join in the time given and start their meeting with the process mentioned on the use cases | --- |
