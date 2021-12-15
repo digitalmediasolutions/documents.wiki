@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2o.com/settings/product-attributes | custom attributes are added on the admin panel by the organizer. these attributes are accustomed to collect additional or more information regarding the product uploaded | additional attributes can be seen when adding products on specification tab and on the full view of the product specification section. To add a product attributes, go to the admin panel dashboard > Settings > saved master data > Product attribute then click the create attribute button | Created attributes should appear on the specification part when adding a product. as well when it is filled up, it can be seen on the full view of product specification section at the event dashboard | --- |
