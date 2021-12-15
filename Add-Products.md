@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/me/new/product | adding products can be in 2 option, one is the organizer will add the products on the admin panel and the other option is the exhibitor will add the products from their event dashboard | to add products on the admin panel, go to the event dashboard > commerce > Product > Create product. for event dashboard log in as an exhibitor > go on the left side menu > product > then click the add product button | products that are uploaded should appear on the products page on both admin panel and event dashboard. if the product is successfully added and active it should be seen on the marketplace as well | --- |
