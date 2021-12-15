@@ -1,1 +1,3 @@
-Insights
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/analytics-details | When the Analytics card is clicked it will open the insight page, On this page it showcase a quick view of the data that's been collected on each time. This page shows a graph to view them by each categories | go to analytic page to view the analytics card, click the analytic card to view the insight page | insight should show the correct data that is coming based on the data sets that's been opened | --- |
