@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| --- | to send message on enquiry, the user that initiated the enquiry can send a message on the supplier before submitting the enquiry. The enquiry message will receive by the supplier who owns the product. enquiry message is found on the enquiry page on each product enquiry. exhibitor can able to respond on the enquiry as well | send an enquiry by clicking the enquiry button on the product. to view the enquiry click the leads and go on the product enquiry tab. to respond on the enquiry click the respond button or simply add text on the chat box | exhibitor can able to receive the enquiry message and respond on it. respond message will have its email notification as well that will be received by the enquiry initiator | --- |
