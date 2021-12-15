@@ -1,1 +1,3 @@
-Filtered dates
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| http://o2o-reporting-v1-env.eba-sms26npm.ap-southeast-1.elasticbeanstalk.com/analytics-details | inside the insight page, data can be filtered by dates. Organizer can able to select what dates should only show on the graph | go to analytic page to view the analytics card, click the analytic card to view the insight page > on the right side of the table, filtered dates are located. > click the date box to select the desire dates to be shown on the graph | once date are selected it should show all those correct data on the graph | --- |
