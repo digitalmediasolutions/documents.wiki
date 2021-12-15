@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/appointments | This is one of the key feature of the platform. if the users status are both online they can start having call or video call on the event dashboard | to start a call, be sure the user status is online, click the call button on the exhibitor/visitor card or profile view.> a ring sound will be heard > allow the camera and microphone permission and wait for the participants to join | another user should get a call from the other user. Getting a call email notification will received as well by the call receiver | --- |
