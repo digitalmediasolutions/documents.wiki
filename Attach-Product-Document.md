@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/me/new/product | Product documents or brochure are added while uploading the products. adding documents needs to be uploaded from the users device. Also the count of documents that can be added depends on the package the exhibitor subscribed | to add product documents or brochure, while adding or editing the product go to the media tab > Product document section and drop and drag the file or choose from your device. wait for it to upload successfully before saving the product | added product document should appear on the product full view page. user can able as well to download the document | --- |
