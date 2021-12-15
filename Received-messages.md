@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/inbox | when the user received messages, an email notification will be received as well by the user. Also, the message icon on the event dashboard should have a notification count indicating that there is a message that's been received. on the chat box if the message is received the check mark will be doubled and colored blue | to see the message received, click the message icon on the top of the event dashboard. or just go on the message email notification and click the button from there. or if the user is online. instant chat box will appear | user should see all the messages they received, on inbox, email notification and instant chat box | --- |
