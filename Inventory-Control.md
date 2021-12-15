@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/me/new/product | When uploading the products go to the inventory tab or inventory section of the page, this allows the exhibitor to add how many was on stock and the minimum quantity order of each product. if the products is out of stock it will automatically disable by the system | to go on the inventory section, edit or add product. finish adding general information and tick the inventory checkbox if it is on stock fill up the fields before clicking next | correct figures should be shown on the product stock and minimum of order section on products full view | --- |
