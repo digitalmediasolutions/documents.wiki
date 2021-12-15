@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/me/update/product/56EJYe24A0 | editing products can happen in two ways, one option is on the admin panel, products can be edited by the organizer. another option is on the event dashboard by the exhibitor | to edit products on the admin panel, go to the event dashboard > commerce > Product > choose the product and click on the 3 dotted action button and click edit. for event dashboard log in as an exhibitor > go on the left side menu > product > open the product to its full view page > click the edit button | product edit page will open and the organizer or exhibitor can edit it | --- |
