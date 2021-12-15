@@ -1,1 +1,3 @@
-this is under account > Engagement
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/appointments | In making a call, be sure that the user status are both online. call will not go thru if the user is offline, during the call user status will become on busy status, so no other users can contact them while on the call | user needs to log in for them to become online. user can change their status on their my profile icon there's an option to put the account online or offline | once on the call user status will change automatically from online to busy | --- |
