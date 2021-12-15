@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/me/new/product | Product image can be uploaded on the event dashboard by the exhibitors while creating the products, another option is on the admin panel, organizer can upload as well a product image of the product | to upload a product image on the event dashboard. log in as an exhibitor > go on the product at the left side menu > add or edit a product > on the last tab which is media > upload the product image from your device before saving. to add on the admin panel go to the event dashboard > Commerce > Product > Select edit or add products > and add product image on the image section before saving | product images that are uploaded should show on the product display or on the product full view page | --- |
