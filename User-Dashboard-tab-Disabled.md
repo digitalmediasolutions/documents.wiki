@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/me/products | These are those uploaded products that are disabled by the exhibitor on their end, but active from the organizers end. those product under this tab needs to be enabled by the exhibitor by ticking the enable check box on the product. before uploading or creating the products. also products that don't have stock will be listed here | to view the disabled product, log in as an exhibitor > go to the side menu and click products > click the disabled tab | products that are disabled should be seen on the this tab, also products that are disabled will not appear on the marketplace | --- |
