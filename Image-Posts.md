@@ -1,1 +1,3 @@
-this is under account > Posts
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/me/feed | if image post are created, exhibitor can upload image from their device also a separate text can add on the image | to add a text post, log in as an exhibitor > side menu More and click post > post page will appear > select image tab > select image from your device > add text content, tick the publish now checkbox > then click post to save | image post will be created successfully and will be listed on the post list as well on the exhibitor full view page under overview tab | --- |
