@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://app.o2o.com/events/mK67nxAMZz/settings | --- | Go to event manage > settings > look for the Hide premium Exhibitors checkbox, tick to enable untick to disable the feature | Premium exhibitor section and tab will be hidden on the event dashboard | --- |
+| https://app.o2o.com/events/mK67nxAMZz/settings | this feature is to hide/unhide the premium exhibitor section on the homepage and on the exhibitor list | Go to event manage > settings > look for the Hide premium Exhibitors checkbox, tick to enable untick to disable the feature | Premium exhibitor section and tab will be hidden on the event dashboard | --- |
