@@ -1,1 +1,3 @@
-this is under account > Posts
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/me/feed | if video post are created, exhibitor needs to add only the video URL from a video platform site, separate text can be added as well on the video. the added video can be set live on a certain period of date and time. | to add a text post, log in as an exhibitor > side menu More and click post > post page will appear > select video tab > Add the video URL > add text content, tick the publish now checkbox > then click post to save | video post will be created successfully and will be listed on the post list as well on the exhibitor full view page under overview tab | --- |
