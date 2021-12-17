@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://app.o2o.com/events/mK67nxAMZz/settings | --- | Go to event manage > settings > look for the Enable Digital Event checkbox, tick to enable untick to disable the feature | Once enabled this will allow some of the digital engagement features to work like request meetings, messaging and video calling, icons will be visible as well. disable to remove those engagements | --- |
+| https://app.o2o.com/events/mK67nxAMZz/settings | Once enabled this will allow some of the digital engagement features to work like request meetings, messaging and video calling, icons will be visible as well. disable to remove those engagements | Go to event manage > settings > look for the Enable Digital Event checkbox, tick to enable untick to disable the feature | Engagement feature should appear on the event dashboard if enabled. users can able to use it properly | --- |
