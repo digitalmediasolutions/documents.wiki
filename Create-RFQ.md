@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/leads/rfqs/new | Creating RFQ is one of the key engagement feature of the system. it allows the buyer to send multiple quotation in once click. once the supplier responded to that RFQ it can start the interaction between the users. also All RFQ that is been created or distributed will be recorded on the admin panel | to create a RFQ Go to the side menu, click the create RFQ > filled up those necessary fields and click submit | Created RFQ will be submitted success fully and recorded on Leads page and on the admin panel | --- |
