@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/marketplace | standard product cards shows the 1st image of the product, product name, pricing and minimum quantity of orders. products should be clickable as well to open the product full view page | to view a product card, go on any product related area on the event dashboard. those showcased details that are been added by the exhibitor when uploading the products will be seen on the card | those correct details will be seen on the exhibitor card, once the card is clicked it will open the product full view page | --- |
