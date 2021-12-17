@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://app.o2o.com/network/people | --- | this is under Network > People | all visitors that are registered on multiple events are listed on this page under same organization | --- |
+| https://app.o2o.com/network/people | On this page, showcase all the visitors or attendees that are registered on your account organization with have different parts of events | this is under Network > People | all visitors that are registered on multiple events are listed on this page under same organization | --- |
