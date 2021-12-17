@@ -1,5 +1,5 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://app.o2o.com/network/people/new | --- | another option to add visitor on the event using the admin panel. Go to network > People > click the button "Create Visitor". Fill up those necessary fields | Organizer can add visitor accounts through the admin panel or organizer dashboard | --- |
+| https://app.o2o.com/network/people/new | another option to add visitor on the event using the admin panel. once they are added they will have their account on the event dashboard | another option to add visitor on the event using the admin panel. Go to network > People > click the button "Create Visitor". Fill up those necessary fields | Organizer can add visitor accounts through the admin panel or organizer dashboard | --- |
 | --- | --- | Major field to add is the Email address | Once email address is added, it cannot be used again to signed up other accounts even deleted. This will used as well as the visitor username. once saved or added. a welcome email and credential will be sent to the email address | --- | 
 | --- | --- | Choose the event where the visitor account belongs | Visitor account will be added to the selected event | --- | 
