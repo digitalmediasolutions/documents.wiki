@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/leads/rfq/ZYOZpgmkxb?filter=Received | all the rfq received can be responded by the exhibitor. once the exhibitor respond on the RFQ the initiator will receive it on their end and start their engagement | to respond on a rfq, go to the specific rfq received on the leads page, click the rfq card to open the page from > click the respond button or simply type on the chat box below | once the rfq responded the initiator will receive the respond via email, notification icon bell and inside the leads page | --- |
