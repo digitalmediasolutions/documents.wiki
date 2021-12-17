@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/me/update/product/56EJYe24A0 | enabling and disabling products allows the exhibitor to have control on their products to be displayed on the marketplace or the the event dashboard | to enable or disable products,  log in as an exhibitor > go to the side menu and click products > choose a product > edit and go on the last page of the product upload > on the enable checkbox, untick to disable the product and tick to enabled the product | products will be displayed on its corresponding tab based on their status | --- |
