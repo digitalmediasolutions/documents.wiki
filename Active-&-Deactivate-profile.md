@@ -1,3 +1,4 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://app.o2o.com/network/people/q5b0mAJ7Mg/edit | --- | All registered visitors details can be viewed in the admin panel by the organizer. go to the visitor acct and click edit. From there all details that the visitor added on the visitor dashboard will be recorded on each designated fields | Once a visitor added or populated details on their account on the event dashboard all fields that have answer will be sync as well on their visitor acct at the admin panel | --- |
+| https://app.o2o.com/network/people/q5b0mAJ7Mg/edit | Active status - these are account that are active and can be seen on the event dashboard
+Deactive status - these are users that needs organizers approval on the admin panel also their account cannot be seen on the event dashboard until they become active status | Organizer can change the status of the account by clicking on the 3 dotted action button and choose weather make the acct active or deactivated | Corresponding status should be applied on the users event dashboard | --- |
