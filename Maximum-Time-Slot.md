@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://app.o2o.com/events/mK67nxAMZz/settings | --- | Go to event manage > settings > tick the enable meeting checkbox > then these options will appear > Choose the maximum time slot in setting up a meeting, tick to enable untick to disable the feature | This settings will by applied once setting up each meetings. this allowed users to choose how long will the meeting last | --- |
+| https://app.o2o.com/events/mK67nxAMZz/settings | this feature allows the organizer to set up a maximum time slot on each meeting created by the users | Go to event manage > settings > tick the enable meeting checkbox > then these options will appear > Choose the maximum time slot in setting up a meeting | This settings will by applied once setting up each meetings. this allowed users to choose how long will the meeting last | --- |
