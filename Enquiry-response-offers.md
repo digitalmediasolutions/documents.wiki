@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/offers/new | this function allows the exhibitor to decide what kind of action the buyer will respond to offer. if enquiry is selected the buyer can ask questions or send message via enquiry | to choose the respond action type, log in as an exhibitor, go to the side menu product > offer tab > and click new offer button > look for the action dropdown section to select the respond action for the offer | chosen action should be applied once the buyer inquire for a certain product offer | --- |
