@@ -1,1 +1,3 @@
-this is under account > Schedule
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/schedule | this page contains a full year calendar and all the schedule of the users on the event. this include meetings and sessions to attend with. if meetings it will change the color automatically based on the status of the meetings. if sessions, it will only shows if there are sessions that you are part with | to view the schedule, log in on the event dashboard > side menu More and look for My Schedule | user should see all the schedule they have on the event | --- |
