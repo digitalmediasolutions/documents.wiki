@@ -1,4 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://app.o2o.com/network/people/q5b0mAJ7Mg/edit | Active status - these are account that are active and can be seen on the event dashboard
-Deactive status - these are users that needs organizers approval on the admin panel also their account cannot be seen on the event dashboard until they become active status | Organizer can change the status of the account by clicking on the 3 dotted action button and choose weather make the acct active or deactivated | Corresponding status should be applied on the users event dashboard | --- |
+| https://app.o2o.com/network/people | Active status - these are account that are active and can be seen on the event dashboard Deactivated status - these are users that needs organizers approval on the admin panel also their account cannot be seen on the event dashboard until they become active status | Organizer can change the status of the account by clicking on the 3 dotted action button and choose weather make the acct active or deactivated | Corresponding status should be applied on the users event dashboard | --- |
