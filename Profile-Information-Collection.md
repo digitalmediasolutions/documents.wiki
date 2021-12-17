@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://app.o2o.com/network/people/q5b0mAJ7Mg/edit | --- | Organizer can see all the information added on each visitor account | all information that is added from the visitor dashboard at the portal will be sync on the admin panel account | --- |
+| https://app.o2o.com/network/people/q5b0mAJ7Mg/edit | Organizer can see all the information added on each visitor account. | to see the visitor information, go to network > people > Edit the visitor profile > from there all the visitor added info are seen | all information that is added from the visitor dashboard at the portal will be sync on the admin panel account | --- |
