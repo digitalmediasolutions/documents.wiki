@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://app.o2o.com/settings | --- | - Organizer can able to add or delete its admin panel acct | - Once action is done account will be deleted, reset or deactivate (currently not yet available) | --- |
+| https://app.o2o.com/settings | Organizer can able to add or delete its admin panel acct. This will delete the data and business permanently | to set  up the deactivate or delete account go to admin panel dashboard > Settings > Reset or delete business | - Once action is done account will be deleted, reset or deactivate (currently not yet available) | --- |
