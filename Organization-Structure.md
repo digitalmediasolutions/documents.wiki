@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://app.o2o.com/launchpad | - All Organization the Organizer is Connected will appear here on its launchpad | - All Organization the Organizer is Connected will appear here on its launchpad | - the Organizer can pick several events that they're connected thru its launchpad | --- |
+| https://app.o2o.com/launchpad | - All Organization the Organizer is Connected will appear here on its launchpad | log in on the admin panel, go on your profile icon on the lower part of the dashboard, open it and click the o2o events logo to redirect on the launchpad | - the Organizer can pick several events that they're connected thru its launchpad | --- |
