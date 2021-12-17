@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/me/products | This tab contains all the products that an exhibitor created for offers. only those published and active products can be created as offers. Once the offer is created it will be listed on this tab and displayed on the marketplace offer section | to view and to add offer, log in as an exhibitor > go to the side menu and click products > click the offer tab > Click new offer | Product offer should be listed on this page with its proper discount details added by the exhibitors | --- |
