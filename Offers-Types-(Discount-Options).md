@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/offers/new | Offer types are compose of 3 option, we have the flat price which a specific price discount can be set on a product. percentage price the discount will based on the how much percentage added and lastly is the free shipping which the products will be sent without shipping fee | to choose the offer type, log in as an exhibitor, go to the side menu product > offer tab > and click new offer button > look for the type section to select the discount options | discount type should apply on the price of the product offered | --- |
