@@ -1,1 +1,3 @@
-this is under account > Posts
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/me/feed | this feature is only available on the video post format. aside from assigning a post schedule. exhibitor can set when will the videos post can be played live. if the video is set live schedule countdown will appear on the video | to add live schedule > go to the post page > choose video format > tick the live video check box > choose the date and time when will the video will be live then click post to save | once a live schedule is set, the video will be displayed on the exhibitor dashboard with coming soon and countdown on when the video will be played live | --- |
