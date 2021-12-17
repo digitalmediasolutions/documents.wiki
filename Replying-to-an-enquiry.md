@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/leads/enquiry/oZ3wRNP4Xe?filter=Received | all the product enquiry received can be responded by the exhibitor. once the exhibitor respond on the enquiry the initiator will receive it on their end and start their engagement | to respond on an enquiry, go to the specific enquiry received on the leads page, click the enquiry card to open the page> click the respond button or simply type on the chat box below | once the enquiry responded the initiator will receive the respond via email, notification icon bell and inside the leads page | --- |
