@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://app.o2o.com/website/themes | --- | Color Theme is available to choose under Admin panel dashboard > Website > Themes. Organizer need to set up the Event dashboard theme based on their design | Once a user go on the event site the event theme will be shown either a default light theme or dark theme | --- |
+| https://app.o2o.com/website/themes | Organizer need to set up the Event dashboard theme based on their design. once theme is selected website colour should be chosen as well | Color Theme is available to choose under Admin panel dashboard > Website > Themes.  | Once a user go on the event site the event theme will be shown either a default light theme or dark theme | --- |
