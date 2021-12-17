@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/marketplace | enquiry notification emails are sent to those exhibitors that owns the product that was selected by the initiator. it is a default system email which contains details of the enquiry and a button to redirect on the enquiry created | choose the products. submit the enquiry, exhibitor who owns the product will receive the enquiry | email notification should receive by those exhibitors that owns the product and see the content to redirect them on the actual enquiry | --- |
