@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/offers/new | creating offer is used by the exhibitor to promote or sell there products with a given discount at a certain time period. | to create the offer, log in as an exhibitor, go to the side menu product > offer tab > and click new offer button >fill up those necessary details to especially the offer type and the start and end date of the offer before saving | offer will be created successfully and listed on the offer tab and on the offer page at the marketplace | --- |
