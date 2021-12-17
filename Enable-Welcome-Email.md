@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://app.o2o.com/events/mK67nxAMZz/settings | --- | Go to event manage > settings > look for the Enable Welcome Email checkbox, tick to enable untick to disable the feature | Once enabled, all new registered will received a system default welcome email from  the system after the submission of registration form, disable to stop sending the welcome email | --- |
+| https://app.o2o.com/events/mK67nxAMZz/settings | this feature is to disable/enable the system default welcome email that is sent same time with the users credentials upon registering on the event | Go to event manage > settings > look for the Enable Welcome Email checkbox, tick to enable untick to disable the feature | Once enabled, all new registered will received a system default welcome email from  the system after the submission of registration form, disable to stop sending the welcome email | --- |
