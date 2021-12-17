@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/marketplace | for non log in users, once the enquiry is done they can continue with the create account form to join the event. once account is created the leads created will be part of enquiry | go to a event public dashboard, look for a certain products and click enquiry button. fill up the email add, quantity interested and message to a supplier before clicking next, filled up those fields on the create account form same with the registration form to join the event | registered users will have its own event dashboard account and will now be part of the event | --- |
