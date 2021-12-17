@@ -1,1 +1,3 @@
-this is under account > Marketplace
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://www.liveglobalexpo.com/leads | Received RFQ are located under leads page on the event dashboard under RFQ tab. As an exhibitor all the RFQ that you received will fell on this page. As well when an exhibitor received a RFQ email notification will be received at the same time | to go on the receive rfq, log in as a exhibitor, go to the side menu and click Leads, this will open the leads page and go on the RFQ tab. this will open defaultly those RFQ you received | Receive page should show those rfq that's been received. this page is separated by its RFQ cards with the RFQ details and status as well | --- |
