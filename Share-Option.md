@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://www.liveglobalexpo.com/session/4R75PaVXYr | --- | Share button can be found and viewable on the full screen view of the conference session | Once the share button is clicked. the session can be shared on social media accts, email and even a shared link option | --- |
+| https://www.liveglobalexpo.com/session/4R75PaVXYr | This share buttons can be used by to users to share the session happening. it can be shared across social media platform or via email. This also help organizer to promote their live sessions | Share button can be found and viewable on the full screen view of the conference session | Once the share button is clicked. the session can be shared on social media accts, email and even a shared link option | --- |
