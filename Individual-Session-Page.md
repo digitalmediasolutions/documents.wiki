@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://www.liveglobalexpo.com/conference | --- | On the conference schedule section, here's where the users can see those individual session added on each date. | Individual session is arrange based on the date and time of its schedule. user can able to view all the details and added info of each session added | --- |
+| https://www.liveglobalexpo.com/conference | On the conference schedule section, here's where the users can see those individual session added on each date and time | on the event dashboard go to > conference page > Conference schedule section | Individual session is arrange based on the date and time of its schedule. user can able to view all the details and added info of each session added | --- |
