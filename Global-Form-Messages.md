@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://app.o2o.com/settings/form-messages | --- | - Organizer can add or customize the success and failure message | - Once added this should show, after filling up or submitting the registration form | --- |
+| https://app.o2o.com/settings/form-messages | This Function allows the organizer to add or customize the success and failure message upon submitting the registration form. this is called as well the Thank you page | - Organizer can add or customize the success and failure message | - Once added this should show, after filling up or submitting the registration form | --- |
