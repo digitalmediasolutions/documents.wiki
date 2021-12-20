@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://www.liveglobalexpo.com/ | --- | As user, when the session is live, a small popup will appear on the lower left part of the event dashboard. | This will show the live session with the embedded video is playing. when the user click the popup box it they will redirect on the full view of the live session  | --- |
+| https://www.liveglobalexpo.com/ | As user, when the session is live, a small popup will appear on the lower left part of the event dashboard. This pop up will only appear if there is a live session happening | The session pop up will appear on event dashboard pages once a session is live | This will show the live session with the embedded video is playing. when the user click the popup box it they will redirect on the full view of the live session  | --- |
