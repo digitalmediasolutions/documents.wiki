@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://www.liveglobalexpo.com/conference | --- | Conference schedule is arranged on the admin panel. it is arrange by ascending order by date and time | Viewers will see the organize session by its date and time of schedule | --- |
+| https://www.liveglobalexpo.com/conference | Conference schedule is arranged on the admin panel. it is arrange by ascending order by date and time. the upcoming or present date will be auto selected once go on the conference page | This page or function is located on the event dashboard > conference page > conference schedule section | Viewers will see the organize session by its date and time of schedule | --- |
