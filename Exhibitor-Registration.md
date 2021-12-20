@@ -1,6 +1,6 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- |
-| https://app.o2o.com/events/oR1M6g62zj/forms/JlkPqJZEa4/edit | --- | - Exhibitor registration are used by the exhibitor to create and account and to register on the event, Organizer can able to edit the content of the default Exhibitor Registration. Name, Description and Custom header text can be editable | - on this page should show the Exhibitor form name, URL, status and the list of forms created | --- |
+| https://app.o2o.com/events/oR1M6g62zj/forms/JlkPqJZEa4/edit | Exhibitor registration are used by the exhibitor to create and account and to register on the event, Organizer can able to edit the content of the default Exhibitor Registration. Name, Description and Custom header text can be editable | to view exhibitor registration form, go to Event > Manage > Setup > Registration | - on this page should show the Exhibitor form name, URL, status and the list of forms created | --- |
 | --- | --- | - here as well they can set up or add the success or Failure message from the Form messages | - Once the Success and failure message is added it should appear after the submission of the form. | --- |
 | --- | --- | - Since this is a exhibitor registration form the target audience should be defaultly a supplier |  - supplier should be defaultly selected, once someone register they will be directly recorded on the Business or exhibitor list | --- |
 | --- | --- | - on Purpose: | - Process should be applied on the form once one of them is selected | --- |
