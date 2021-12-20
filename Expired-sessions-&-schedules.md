@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://www.liveglobalexpo.com/conference | --- | Once the session and scheduled expired it will still remain on the same date | session will still be viewable even it is already done | --- |
+| https://www.liveglobalexpo.com/conference | Once the session and scheduled expired it will still remain on the same date. Users can able to view it. As well if there is an added recorded video on it. viewers can able to play the recordings | This section still located on the Conference schedule section on the event dashboard conference page | --- |
