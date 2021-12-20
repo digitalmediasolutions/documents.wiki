@@ -1,6 +1,6 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://app.o2o.com/events/oR1M6g62zj/schedules/new | --- | Edit the name and Description - | Once added, the name should appear on the schedule page list | --- |
+| https://app.o2o.com/events/oR1M6g62zj/schedules/new | This allows the Organizer to change the given info or date and time of the session schedule created. | Edit the name and Description - | Once added, the name should appear on the schedule page list | --- |
 | --- | --- | Choose the Segment type | Once segment type is selected it should be played on proper location or pages | --- | 
 | --- | --- | Choose those topics added | the topics selected will be attached to the schedule created | --- | 
 | --- | --- | Add the speaker on that schedule | the speaker selected will be added to the schedule and topics created. As well it will appear on the event dashboard conference page and on the schedule list page | --- | 
