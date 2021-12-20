@@ -1,1 +1,3 @@
-this is under account > Forms
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| --- | These are those confirmation emails that the user will receive when they register on the registration form. This needs to be created on the Email customization feature and selected on the edit form or creating new form | This should be located on the Form page on the admin panel. | The Confirmation email attached to the form will be sent to the registered users once the do the submission of the form | --- |
