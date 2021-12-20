@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://app.o2o.com/events/oR1M6g62zj/topics/new | --- | session can be embedded on the conference page when the session is live. just go to  Event Manage > Online > Topics > Edit or Add the sessions you want to add the embedded code. click save.  | when the live session is happening. the embedded link will be played on the conference live page. | --- |
+| https://app.o2o.com/events/oR1M6g62zj/topics/new | session can be embedded on the conference page when the session is live. Organizer just need to add the embedded link on the admin panel in order to be visible on the event dashboard | to embed just go to  Event Manage > Online > Topics > Edit or Add the sessions you want to add the embedded code. click save. | when the live session is happening. the embedded link will be played on the conference live page. | --- |
