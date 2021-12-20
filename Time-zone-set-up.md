@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| https://app.o2o.com/events/oR1M6g62zj/schedules/new | --- | The time zone selected on the event creation will be applied on the scheduling the topics | the time zone of the event will be followed when creating the schedule | --- |
+| https://app.o2o.com/events/oR1M6g62zj/schedules/new | The time zone selected on the event creation will be applied on the scheduling the topics. The session time zone will automatically convert as well to the users time depends on their browsers time zone | to check the event time zone, Go to event Manage and go to time zone section | the time zone of the event will be followed when creating the schedule | --- |
