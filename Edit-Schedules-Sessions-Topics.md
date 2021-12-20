@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| --- | This allows the organizer to edit those created topics. fix the content and finalized the details. all changes will be applied on the event dashboard | Edit Session/Topics -  on the session list, click on the 3 dotted action button and edit | It will open the edit page of the session/topics. add/edit of those necessary fields | --- |
