@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/meetings/create | This is where the creator limit the access of the meeting created. Option can be on Public which the meeting will be accessible for all. Password protected which the creator will set up a password before the participants can able to access it. Lastly we have the Appointment based in which the meeting can access only during the availability of the user | This fields will be shown on the create meeting page > meeting access section then choose the desire restriction access for your meeting | chosen access should be applied on the meeting access settings | --- |
