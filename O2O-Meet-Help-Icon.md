@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/ | This Icon shows help or assistance for the users. this icon contains documentation, the support site and the contact us info. this can also used by the user incase they have any concern on the platform | click on the help icon and dropdown will appear. choose the type of help needed | help option should transfer to each designated action once chosen | --- |
