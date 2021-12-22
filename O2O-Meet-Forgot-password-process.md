@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/forgot-password | this function help the user reset their password | click the Forgot password button > Add the email add > link will be sent on the email to receive the password | forgot password email link should be receive on the email entered and from their they can add a new password | --- |
