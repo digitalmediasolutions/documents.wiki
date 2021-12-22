@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/create | This allows the user to create stream and able to present live on their participants | To create stream, click the Create a Stream button on the Stream page, this will redirect to another page, fill up those needed fields and save | once the button is click it will open another page to add the details of the stream | --- |
