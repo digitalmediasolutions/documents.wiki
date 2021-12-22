@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms | This section on the room page showcase the list of the rooms. This are also separated by name,  Duration, Status and Action. From here the user can able to see the main details of the room | log in on your account > go to room page > scroll down to see the room list section | this should showcase all the rooms created on the account with correct details | --- |
