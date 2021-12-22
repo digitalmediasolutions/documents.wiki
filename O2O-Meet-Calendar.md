@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/appointments | This showcase a full year calendar on the appointment page. View can be changed as well by Month, Week, Day and per Agenda | this show on the 2nd section of the appointment page | all the appointments should be shown on the calendar with its proper date and time | --- |
