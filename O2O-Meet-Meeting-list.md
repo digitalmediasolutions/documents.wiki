@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/meetings | This section on the meeting page showcase the list of the meetings created. This are also separated by name,  Access type, Status and Action. From here the user can able to see the main details of the room | log in on your account > go to meeting page > scroll down to see the meeting list section | this should showcase all the meetings created on the account with correct details | --- |
