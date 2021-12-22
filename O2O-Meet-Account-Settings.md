@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/account | This page shows after clicking the account option on the profile icon. this page showcase as well Profile tab, security tab and availability tab. this settings allows the user to update their profile | Go on the profile icon and click account | User should be redirect on the account page and able to update their profile | --- |
