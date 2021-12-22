@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/create | This is where the user or organizer set up when will the be the date and time of the room schedule | This fields will be shown on the create room page > Click the field > Choose the date and time | field should provide the full year option for date and time for the creator to choose on | --- |
