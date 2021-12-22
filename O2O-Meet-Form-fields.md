@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/forms/5EldWYxLQw/edit | This section allows to drop and drag different fields in creating the form. This can change as well the order of fields and edit the title. Some fields needed to add option for answers. Once done on the preview all fields added should appear on the created form | this field is located inside the form creation page >  Form field | Chosen fields and added details should appear on the form once created | --- |
