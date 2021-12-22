@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/forms | This section showcase the list of form that's been created. it is separated by 2 columns the name and action | To go on form list, Log in to your account > go on the side menu > click forms to open the page > on the page list section is available | User should able to see all the form added on this section | --- |
