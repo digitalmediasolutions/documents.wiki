@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/ | This section showcase those particular sessions that your account attended or participated with | This section is seen on the dashboard or homepage of the account | this section should show the correct data of each session that the user attended. the list should show the channel name, type, viewing time and should be clickable to open | --- |
