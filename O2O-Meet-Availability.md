@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/account | This tab shows the availability of the user. User can able to set up their availability, so once other user send them a meeting invite with o2o meet, they can choose only on the date and time of your availability | Go on the profile icon and click account > Click availability tab and Set your account availability settings here. | user can able to select the date and time depends on their availability. this should be save and applied properly on the user schedule | --- |
