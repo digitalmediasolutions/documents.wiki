@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/create | This allows the user to create room and have a live interaction with other users | To create Room, click the Create a Room button on the Room page, this will redirect to another page, fill up those needed fields and save | once the button is click it will open another page to add the details of the room | --- |
