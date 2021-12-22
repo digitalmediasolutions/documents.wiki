@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/ | This is another way on registering on the platform. O2O meet are accepting google accounts to create an account to it. These are convenient way to register using google accounts | On the log in page > Click on the Sign in with google > Choose the Gmail to use > add the password > and it will log in successfully | The user should able to register and sign in using their google account | --- |
