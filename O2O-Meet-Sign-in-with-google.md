@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/login | This feature allows the user to sign in by using their google account | click the sign in with google button > choose the Gmail to be used and enter password. > click sign in and it will log in to the platform | User should able to use their google account to log in to the platform by using the sign in with google button | --- |
