@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams | This section on the stream page showcase the list of the streams. This are also separated by Stream name,  Duration, Status and Action. From here the user can able to see the main details of the stream | log in on your account > go to stream page > scroll down to see the stream list section | this should showcase all the streams created on the account with correct details | --- |
