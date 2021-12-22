@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/register | If the user don't have any account yet they need to signup for new account. Creating an account is needed to access the platform |  to register go on their O2O meet site > Click Don't have an account or Sign up with Google > Filled up the fields with name email and password then click the sign up button. | User should register successfully and receive welcome email from the platform. Also, they should receive a verification email from it | --- |
