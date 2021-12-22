@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| This is where the user or organizer set up the time zone of the room, this is as well indicated what country the room will be hosted | This fields will be shown on the create room page > Click the field to show the dropdown > click the exact or nearest time zone on when will the room will be happening | field should show all the option on different time zone on each country | --- | --- |
