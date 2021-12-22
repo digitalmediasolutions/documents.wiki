@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/create | This is an option to the creator to add branding for their stream. the logo and banner will be shown on the landing page of the stream and inside the stream room. | This fields will be shown on the create stream page > go to customize image section > add images from your device, PNG, JPG and GIF can be accepted up to 10mb file size | Added image should upload successfully and be shown on the stream landing page and stream room | --- |
