@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/forms | this is where the creator can edit or adjust some details on the form created | inside the form page, on the list section click the Action button to see the options > click Edit | it will transfer to the edit page of the form and user can able to adjust details on the form created | --- |
