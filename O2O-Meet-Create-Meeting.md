@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/meetings/create | This allows the user to host a meetings and have a live discussion with the participants. | To create meeting, click the Create a meeting button on the meeting page, this will redirect to another page, fill up those needed fields and save | once the button is click it will open another page to add the details of the meeting | --- |
