@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/create | This is where the user or organizer set up the time zone of the stream, this is as well indicated what country the live stream will be broadcast | This fields will be shown on the create stream page > Click the field to show the dropdown > click the exact or nearest time zone on when will the live stream will be happening | field should show all the option on different time zone on each country | --- |
