@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms | On this page, Users can able to view the list of rooms created. Use rooms to facilitate live engaging sessions with up to 100 attendees. Customize your landing page, attach forms and start polls to give your attendees an interactive experience | to go on the stream page, log in to your account > go on the homepage > Side menu Rooms > Click to open the page | User can able to view the page, the rooms that are created under their account and able to create a new rooms to share with other users | --- |
