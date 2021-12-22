@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/forms/5EldWYxLQw/edit | this feature on the creating form is to locate the alignment of the text or title of each field added, choose from the option whether you want it to be on the right, centered or left alignment | this field is located inside the form creation page >  Form alignment section | Chosen alignment should apply on the created form | --- |
