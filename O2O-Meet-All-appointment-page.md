@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/appointments | This page showcase all the list of appointments the user have booked and received. From here user can able to arrange their own schedule | Log in to your account > on the side menu Choose appointment and open | Appointment page will open and user can able to view all the schedule they have on the o2omeet | --- |
