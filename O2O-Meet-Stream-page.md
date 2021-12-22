@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams | This page showcase all the streams that's been created on the account. Use streams to facilitate live conferencing sessions with up to 10,000 viewers. You can customize your landing page, attach forms and allow registrations to generate new leads and connections while the session is ongoing. | to go on the stream page, log in to your account > go on the homepage > Side menu Streams > Click to open the page | User can able to view the page, the streams that are created under their account and able to create a new stream | --- |
