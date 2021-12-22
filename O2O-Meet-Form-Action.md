@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/forms | This functions shows the option on what action to be done on the form. User can able to preview, edit, view those submitted form and remove. | inside the form page, on the list section click the Action button to see the options | user should able to see all the action option for the form | --- |
