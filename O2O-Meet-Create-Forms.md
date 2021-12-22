@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/forms/5EldWYxLQw/edit | This feature allows the user to create form to be showcased on their participants during the live sessions. User can able to add or customize different field needed to collect info to the participants | inside the form page, on the list section click the Create a form button | once the button is clicked. it will open the form creation page in which the user can start creating the form | --- |
