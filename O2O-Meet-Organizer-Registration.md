@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/ | Organizer registration came from the Account that created on O2O Event admin panel. Once an organizer have an o2o events admin panel they will have an access on their o2o meet platform. This is also depends on the Organizer subscription | Once onboarded they will have their o2o meet account | Organizer will have its own account on o2o meet same time with o2o events admin panel | --- |
