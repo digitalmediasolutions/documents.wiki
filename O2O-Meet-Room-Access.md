@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/create | This is where the creator limit the access of the room created. Option can be on Public which the room will be accessible for all. Password protected which the creator will set up a password before the participants can able to access it. Lastly we have the Registration (unique access code) in which the user needs to enter their email to receive a unique access code to enter on the room | This fields will be shown on the create room page > Event access section then choose the desire restriction access for your room | chosen access should be applied on the room access settings | --- |
