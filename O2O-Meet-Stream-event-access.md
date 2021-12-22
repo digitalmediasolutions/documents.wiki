@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/create | This is where the creator limit the access of the stream created. Option can be on Public which the stream will be viewable for all. Password protected which the creator will set up a password before the viewers can able to access it. Lastly we have the Registration (unique access code) in which the user needs to enter their email to receive a unique access code to enter on the stream | This fields will be shown on the create stream page > Event access section then choose the desire restriction access for your stream | chosen access should be applied on the stream access settings | --- |
