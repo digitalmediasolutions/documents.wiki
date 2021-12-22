@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/create | This is an option to the creator to add branding for their stream. the logo will be shown on the landing page of the room and inside the room. | This fields will be shown on the create room page > go to customize image section > add images from your device, PNG, JPG and GIF can be accepted up to 10mb file size | Added image should upload successfully and be shown on the room landing page and room | --- |
