@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/register | O2O meet account holder should register 1st on the Event site to have an account and access the platform |  to register go on their O2O meet site > Click Don't have an account or Sign up with Google | Once user is register they can now access the O2O meet dashboard | --- |
