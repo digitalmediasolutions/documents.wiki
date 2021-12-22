@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/account | This tab contains those basic and important details of the user. Those fields can be added or edited by the user (except for the email address) | Go on the profile icon and click account > Click profile tab and add answers on the fields provided | User can able to add or edit basic information on the given field. those info added should be saved successfully | --- |
