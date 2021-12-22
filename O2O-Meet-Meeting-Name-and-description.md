@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/meetings/create | This fields are needed to recognize the meeting created, Also once this is added it will be shown on the meeting landing page. still it can be edited once saved | This fields will be shown on the create meeting page | User can able to add text content on those field | --- |
