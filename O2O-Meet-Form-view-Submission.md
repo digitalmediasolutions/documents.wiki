@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/forms | this action allows the creator to view all those submitted forms by the participants during the session. From the page as well User can able to export the submissions | inside the form page, on the list section click the Action button to see the options > click Edit | it will transfer to another page where the submitted form are listed | --- |
