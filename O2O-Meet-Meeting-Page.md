@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/meetings | On this page, Users can able to view the list of meetings created. Use meetings to connect with anyone with added features such as polling, sharing products and lead generation forms | to go on the stream page, log in to your account > go on the homepage > Side menu Rooms > Click to open the page | User can able to view the page, the rooms that are created under their account and able to create a new rooms to share with other users | --- |
