@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/recordings | This page contains all the recording that was capture via different channels | To go on recording page, Log in to your account > go on the side menu > click recordings to open the page | User should able to view all those recordings that was recorded during a live session | --- |
