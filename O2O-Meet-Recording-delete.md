@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/recordings | This action allows the creator to remove or delete the recording that was saved | inside the recording page, on the list section click the Action button to see the options > click Remove | Once the recording is deleted it will be remove on the account and on the list permanently | --- |
