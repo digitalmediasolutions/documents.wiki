@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/polls | create polls to get quick, valuable information from your audience. You can attach a poll to any channel on the channel page | inside the polls page, on the list section click the Create product button | once the button is clicked. it will popup  the polls creation form in which the user can start creating the polls | --- |
