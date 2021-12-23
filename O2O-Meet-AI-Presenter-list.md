@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/ai_presenter | This section showcase the AI Presenter that was saved. the section are separated by columns info which are Title, Transcript, status and Action. | To go on AI Presenter list, Log in to your account > go on the side menu > click AI presenter to open the page > on the page, list section is available | User should able to see all the AI presenter video saved on this section | --- |
