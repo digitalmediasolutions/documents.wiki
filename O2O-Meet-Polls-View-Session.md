@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/polls/NwL7VlbxrA/sessions | This action shows a list of all polling sessions conducted for this poll. Here you can view or export results for each session. | inside the polls page, on the list section click the Action button to see the options > click view sessions | it will show a pop up to edit the details of the polls created | --- |
