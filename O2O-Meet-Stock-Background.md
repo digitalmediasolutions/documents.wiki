@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/ai_presenter/create_video | This is to choose what stock image background the video will have | This fields will be shown on the Generate AI Video page >  click the field to see the dropdown option > select a background on the options | Corresponding fields that are filled up should be applied on the created AI presenter video. | --- |
