@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/ai_presenter/create_video | This is how the back ground of the avatar will looks like. they can choose with a rectangular shape or circular | This fields will be shown on the Generate AI Video page > click the field if it will be rectangular or circular | Corresponding fields that are filled up should be applied on the created AI presenter video. | --- |
