@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/organization/tab/team | this is where you will add a team member on your account. add the email and an invitation will be sent to them | Log in to your account > go on the side menu > click Organization to open the page > Click team tab > Invite team member > add the email of the team member | once added team member will receive an invitation to join the account. Member added will be listed as well on this tab | --- |
