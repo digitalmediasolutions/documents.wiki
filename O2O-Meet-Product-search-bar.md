@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/products | Use to search a certain info by entering just the keyword. the keyword enter will be searched only inside the product page | log in on your account > go to product page > click the search bar, enter the keyword to provide the result | entered keyword should be shown if data is available | --- |
