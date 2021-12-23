@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/organization/tab/team | This tab is where you can add or manage the team member which can access your o2o meet account. | Log in to your account > go on the side menu > click Organization to open the page > Click team tab | User can able to add team member to mange their account. Member added will be listed as well on this tab | --- |
