@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/organization/tab/billing | this tab allows the user to add the payment details of the account | Log in to your account > go on the side menu > click Organization to open the page > Click Billing tab > choose payment method | payment details of the user should be added successfully | --- |
