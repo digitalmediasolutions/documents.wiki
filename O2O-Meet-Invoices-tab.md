@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/organization/tab/invoices | This is where the user views the organization's past and upcoming invoices |  Log in to your account > go on the side menu > click Organization to open the page > Click Invoice tab | it will shows all the records of those receipt that the user received | --- |
