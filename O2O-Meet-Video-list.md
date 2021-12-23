@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/media | This section showcase the videos that was added. the section are separated by columns info which are Name, Size, Type and Action. | To go on Video list, Log in to your account > go on the side menu > click product to open the page > on the page, list section is available | User should able to see all the videos added on this section | --- |
