@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| --- | Once the the view action was clicked. it will transfer to the Video page, in which the AI Presenter video is saved. From here you can have the preview of the AI Presenter created | inside the AI Presenter page, on the list section click the Action button to see the options > Click View then it will redirect to the Video page > on the video page > Click action and preview | created AI Presenter video should be viewable once it is successfully processed | --- |
