@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/ai_presenter/create_video | This is where you will add what script you would like the AI to say | This fields will be shown on the Generate AI Video page > add text content on a paragraph or sentence with proper punctuation marks so the avatar will pronounce properly | Corresponding fields that are filled up should be applied on the created AI presenter video. | --- |
