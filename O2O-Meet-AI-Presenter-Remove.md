@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/ai_presenter | This action allows the creator to remove or delete the AI Presenter Video added. | inside the AI Presenter page, on the list section click the Action button to see the options > click Remove | Once the Vides is deleted it will be remove on the account and on the list permanently | --- |
