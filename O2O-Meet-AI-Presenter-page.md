@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/ai_presenter | This page contains all the AI Presenter video that was created. this page provides the list and to create a new one | To go on AI Presenter page, Log in to your account > go on the side menu > click AI Presenter to open the page | User should able to view all those created AI presenter videos | --- |
