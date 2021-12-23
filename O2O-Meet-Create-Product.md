@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/products | This allows the user to add products on their account so they can able to showcase it during the live stream and meeting with their participants | inside the product page, on the list section click the Create product button | once the button is clicked. it will popup  the product creation page in which the user can start creating the product | --- |
