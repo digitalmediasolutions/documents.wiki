@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/organization/tab/profile | This page is where the users can manage the organization settings, profile and team members. | To go on Organization page, Log in to your account > go on the side menu > click Organization to open the page | User should able to upload videos and view all the video list that's been added | --- |
