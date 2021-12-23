@@ -1,3 +1,3 @@
 | URL| Business Rules/Logic | Use Cases | Expected | TC |
 | --- | --- | --- | --- | --- | 
-| --- | This is where the user can create and see the forms that was created on their account. Create and customize your forms to gather information from your audience during sessions. | To go on form page, Log in to your account > go on the side menu > click forms to open the page | User should able to create form and view all the form list that's been active or created | --- |
+| --- | This section showcase the product that was added. the section are separated by columns info which are Image, Name, Vendor, Currency, Cost and Action. | To go on product list, Log in to your account > go on the side menu > click product to open the page > on the page, list section is available | User should able to see all the product added on this section | --- |
