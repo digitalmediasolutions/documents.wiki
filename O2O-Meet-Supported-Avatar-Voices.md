@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/ai_presenter/create_video | In order the option to appear on this field, user needs to choose first an avatar. This field allows the user to choose how the voice will be delivered by the avatar | This fields will be shown on the Generate AI Video page > Choose 1st and avatar to appear this section > click  the fields to show the drop down, > select the voices from the dropdown | Corresponding fields that are filled up should be applied on the created AI presenter video. | --- |
