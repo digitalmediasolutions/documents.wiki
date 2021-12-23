@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/ai_presenter/create_video | This field allows the user to select the Avatar of your AI. The avatar you select will affect the voice and language option available | This fields will be shown on the Generate AI Video page > Click the field > click the plus icon to select the avatar | Corresponding fields that are filled up should be applied on the created AI presenter video. | --- |
