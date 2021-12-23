@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/polls | This functions shows the option on what action to be done on the polls. User can able to edit, view the session and remove the polls added | inside the polls page, on the list section click the Action button to see the options | user should able to see all the action option for the polls | --- |
