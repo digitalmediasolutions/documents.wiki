@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/ai_presenter/create_video | This is to put a background sounds on the video that will be create, this will be played same time when the avatar is speaking | This fields will be shown on the Generate AI Video page > choose one sound track that will be played during the presentation | Corresponding fields that are filled up should be applied on the created AI presenter video. | --- |
