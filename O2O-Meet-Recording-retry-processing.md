@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/recordings | This only appears if the recording status was failed. This allow to retry the process in which the system will reprocess the recording | inside the recording page, on the list section click the Action button to see the options > Click Retry process | system should able to reprocess the recording and if the data is available it will retrieve it. | --- |
