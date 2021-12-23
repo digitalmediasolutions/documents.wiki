@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/media | this page showcase those uploaded video. These can be used to push pre-uploaded videos into your streams to be shared with your audience | To go on video page, Log in to your account > go on the side menu > click Videos to open the page | User should able to upload videos and view all the video list that's been added | --- |
