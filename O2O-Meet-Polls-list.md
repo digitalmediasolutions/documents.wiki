@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/polls | This section showcase those polls that was added. the section are separated by columns info which are Name, Question, Item count and Action. Those details that are appearing came from the fields while creating the polls | To go on Poll list, Log in to your account > go on the side menu > click Poll to open the page > on the page, list section is available | User should able to see all the polls added on this section | --- |
