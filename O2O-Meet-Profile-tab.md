@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/organization/tab/profile | this tab is where to Update your organization's profile. This information will be visible throughout your events on O2O Meet | Log in to your account > go on the side menu > click Organization to open the page > This tab will auto appear on the page  or click profile tab to appear | Users can able to add or edit details regarding its organization | --- |
