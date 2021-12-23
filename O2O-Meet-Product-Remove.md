@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/products | This action allows the creator to remove or delete the product added. | inside the product page, on the list section click the Action button to see the options > click Remove | Once the product is deleted it will be remove on the account and on the list permanently | --- |
