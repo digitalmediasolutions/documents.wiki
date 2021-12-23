@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/products | This functions shows the option on what action to be done on the product. User can able to View, edit, and remove the products added | inside the product page, on the list section click the Action button to see the options | user should able to see all the action option for the products | --- |
