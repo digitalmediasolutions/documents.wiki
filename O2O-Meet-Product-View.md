@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/products | once this action is selected a quick pop up preview of the product will be shown. This is to check if the product have its correct details | inside the product page, on the list section click the Action button to see the options > click view | a pop up will appear to have the preview of the product added | --- |
