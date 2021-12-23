@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/products | Users or organizer can add products to showcase them on the participants during the live session. Create products to display and share them within your sessions. | To go on product page, Log in to your account > go on the side menu > click Products to open the page | User should able to upload products and view all the products list that's been added | --- |
