@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/ai_presenter/create_video | Create custom AI generated videos to add to your next upcoming event. All processed videos will be added to the videos section. | inside the AI Presenter page, on the list section click the Generate Video to open the generate page | Will redirect to the generate page to fill up those needed fields to create the Video | --- |
