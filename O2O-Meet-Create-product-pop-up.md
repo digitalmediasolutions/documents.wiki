@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/products | This pop up is composed of different fields, where all the product details should be added  before uploading the products. be sure to add the price and currency if necessary. as well do upload images that will be coming on the users device | On the product creation pop up, filled up the fields before clicking the Add button | Added details should appear on products once it is viewed or shared with the participants | --- |
