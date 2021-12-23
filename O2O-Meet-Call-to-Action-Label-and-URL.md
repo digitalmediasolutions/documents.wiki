@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/ai_presenter/create_video | This fields are use to create a button on the Video, add 1st the action label or button title and then add the link to hyperlink the button once clicked | This fields will be shown on the Generate AI Video page > text that will be added will appear on the button > once the button is clicked, URL should be added to hyperlink it | Corresponding fields that are filled up should be applied on the created AI presenter video. | --- |
