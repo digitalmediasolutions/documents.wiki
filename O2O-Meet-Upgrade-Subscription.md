@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/subscription/plans | This is a button on the page where the users can able to choose the plans that they will subscribed, depends on their budget and features | Log in to your account > go on the side menu > click Organization to open the page > Click the Upgrade subscription button to open the plan page | plan features or option will be visible on this page | --- |
