@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/ai_presenter/create_video | This fields are needed to recognize the AI Video created, Also once this is added it will be shown on the list page | This fields will be shown on the Generate AI Video page > add a text content on this field | User can able to add text content on those field | --- |
