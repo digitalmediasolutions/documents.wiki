@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/subscription/plans | This showcase all the limitations and features that are included on the plans. If these features or limits are not enough for your requirements, the o2o meet team will happy to discuss your requirements | Log in to your account > go on the side menu > click Organization to open the page > Click the Upgrade subscription button to open the plan page | plans with different features and prices will appear. Also users can choose monthly or annual subscription | --- |
