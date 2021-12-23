@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/recordings | This section showcase the recordings that was saved. the section are separated by columns info which are Name, Channel, status and Action. | To go on Recording list, Log in to your account > go on the side menu > click recordings to open the page > on the page, list section is available | User should able to see all the recordings saved on this section | --- |
