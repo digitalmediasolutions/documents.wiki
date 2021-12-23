@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/media | This functions shows the option on what action to be done on the Videos. User can able to edit, preview and remove the videos added | inside the video page, on the list section click the Action button to see the options | user should able to see all the action option for the videos | --- |
