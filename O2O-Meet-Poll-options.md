@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/polls | this are those option or answer where the participants can choose. Click the  plus icon to add more option. this has only limitation to 5 items only | On the polls creation pop up, filled up this fields before clicking the Add button | Once added. this will be showcase on the participants once the poll appear | --- |
