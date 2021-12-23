@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/organization/tab/billing | This is where the user manage the organization's subscription and payment method | Log in to your account > go on the side menu > click Organization to open the page > Click Billing tab | will show the users plan that was subscribed and to set up their payment method | --- |
