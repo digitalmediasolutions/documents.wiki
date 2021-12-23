@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/polls | Polls page showcase those polls that's been created on your account. This page also allows user to create polls | To go on polls page, Log in to your account > go on the side menu > click Polls to open the page | User should able to upload products and view all the products list that's been added | --- |
