@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/subscription/plans | The plan will be subscribed an paid by yearly basis | Log in to your account > go on the side menu > click Organization to open the page > Click the Upgrade subscription button to open the plan page > Click the option Annually | this will count the plan price per Year | --- |
