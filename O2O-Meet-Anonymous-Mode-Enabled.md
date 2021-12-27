@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | Organizer allowed those anonymous users to watch the stream even they don't have any o2o meet account. the system will not able to capture details of those anonymous users. | Go to the Stream page > click the settings tab > Enable or disable the desire settings | Chosen settings will be applied on the stream | --- |
