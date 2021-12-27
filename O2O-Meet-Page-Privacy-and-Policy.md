@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | Link the privacy policy and terms and condition on this field. this only require a link | Inside the Custom tab on the stream page > click the page tab and add your PP and T&C links. only links are allowed | once added it will appear as well on the landing page. once the PP and T&C button is click it will redirect to the given links | --- |
