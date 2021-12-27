@@ -1,1 +1,1 @@
-O2O Meet Channels
+*[O2O Meet Streams](https://github.com/digitalmediasolutions/documents/wiki/O2O-Meet-Streams)
