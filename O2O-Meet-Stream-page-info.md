@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | This page showcase the stream details link. controls and customization that can be done on it. each tab has different functionality | to view the page, Log in to your account > go on the side menu > click stream > Click the name or title of the stream on the stream list > then it will redirect to the stream page | stream page will open and users can able to see the controls and details of the it | --- |
