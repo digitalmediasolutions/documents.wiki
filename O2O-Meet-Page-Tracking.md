@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | Connect analytics services to get more insights into how your visitors interact. it require to add only the ID | Inside the Custom tab on the stream page > click the page tab and add your Tracker ID on the designated field. Only ID is required | Tracker will be connected on the landing page | --- |
