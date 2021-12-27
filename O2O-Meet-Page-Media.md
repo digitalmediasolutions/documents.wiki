@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | This is where the organizer can add a banner or a embedded image/video to appear on the stream landing page | Inside the Custom tab on the stream page > click the page tab and upload an image or add the embedded link to add a media | media added will appear on the stream landing page on the banner area | --- |
