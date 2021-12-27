@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | on this field add your social media links to appear on the stream landing page | Inside the Custom tab on the stream page > click the page tab and add your social media links. Only links are required | once added this will appear on the stream landing page with social media icons | --- |
