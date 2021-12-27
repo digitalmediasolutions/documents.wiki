@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | This fields allows to add a custom button in which it can hyperlink to a certain URL | Inside the Custom tab on the stream page > click the page tab and add text and link on the custom link field | once saved it will added details will appear on the stream landing page | --- |
