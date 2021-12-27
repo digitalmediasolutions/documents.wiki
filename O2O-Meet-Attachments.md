@@ -59,7 +59,7 @@
   * [O2O Meet Recording delete](https://github.com/digitalmediasolutions/documents/wiki/O2O-Meet-Recording-delete)
 
 
-* [O2O Meet AI Presenter](https://github.com/digitalmediasolutions/documents/wiki/O2O-Meet-AI-Presenter)
+*[O2O Meet AI Presenter](https://github.com/digitalmediasolutions/documents/wiki/O2O-Meet-AI-Presenter)
   * [O2O Meet AI Presenter page](https://github.com/digitalmediasolutions/documents/wiki/O2O-Meet-AI-Presenter-page)
   * [O2O Meet AI Presenter search bar](https://github.com/digitalmediasolutions/documents/wiki/O2O-Meet-AI-Presenter-search-bar)
   * [O2O Meet AI Presenter list](https://github.com/digitalmediasolutions/documents/wiki/O2O-Meet-AI-Presenter-list)
