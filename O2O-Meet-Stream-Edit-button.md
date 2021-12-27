@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | This button allows the user or organizer to edit those main information of the stream. This will transfer them to the Stream Edit page | this button is found inside the stream page info > click the button to Edit the stream info | it will redirect to the edit page to adjust the field content | --- |
