@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | This tab is the default tab on the stream page, this tab showcase the details that was added on creating the stream on the 1st section. on the 2nd section is showcase the quick links and QR code to access the stream, as well it has the embedded code to embed your stream any where | Go to the Stream page > click the Details tab | should show the main details of the stream created. Landing page links, embedded link and QR code should be working and visible | --- |
