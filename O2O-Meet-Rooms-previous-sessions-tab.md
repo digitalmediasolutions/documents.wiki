@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/DqLM7gM4Z6 | This tab showcase those previous sessions that are collected during the live Room session. sessions are divided once the it is paused | Go to the Rooms page > click the previous session tab | should show the list of previous sessions that happened during the live Room sessions | --- |
