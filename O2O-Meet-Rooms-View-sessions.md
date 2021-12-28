@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/DqLM7gM4Z6 | this action transfer to the view session page in which all polling sessions conducted for this poll. Here you can view or export results for each session. | Go to the Rooms page > click the polls tab > the Action button on the right side of the list. > Click view sessions | should transfer on the view session page and able to see the poll records if available | --- |
