@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/JzYxnlj29v | This tab is the default tab on the room page, this tab showcase the details that was added on creating the room on the 1st section. on the 2nd section is showcase the quick links and QR code to access the room. | Go to the room page > click the Details tab | should show the main details of the room created. Landing page links and QR code should be working and visible | --- |
