@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | This action is an option for the organizer to detach or remove the attached video on the stream | Go to the Stream page > click the Video tab > the Action button on the right side of the list > Click detach | Video should be remove on the list and detached from the stream | --- |
