@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | Upload pre-recorded videos and attach them to playback during a session. Those videos that will be attached came from the video uploaded on the video page | Go to the Stream page > click the Video tab > open the Attach a video > click the dropdown > Select from the list of media you've uploaded | a pop up will appear to, option will came from those videos that are uploaded on media | --- |
