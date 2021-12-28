@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/DqLM7gM4Z6 | This button is to start adding participants on the Room. Once click all fields should be filled up specially the type of role of the participants. this will base the participants action and limitation on the Room | Go to the Room page > click the participants tab > click the add participants button. a pop up will show and fill up those fields needed | all answered fields should appear on the participants profile as well, an invitation will be sent to their email if the sent invitation checkbox was ticker | --- |
