@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/JzYxnlj29v | This button allows the user or organizer to edit those main information of the room. This will transfer them to the room Edit page | this button is found inside the room page info > click the button to Edit the room info | it will redirect to the edit page to adjust the field content | --- |
