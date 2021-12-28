@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | this button showcase those option what action can be done on those sponsor added. it can view, edit or delete those added | Go to the Stream page > click the Sponsor tab > the Action button on the right side of the list. > Click to see the options | Options should work according to its action | --- |
