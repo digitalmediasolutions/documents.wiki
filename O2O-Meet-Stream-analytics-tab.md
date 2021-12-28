@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | This tab is showcasing those analytic reports gathered on the live stream. This will show the different distributions like rating, leads and participant type. This will help the organizer gather the records on their stream | Go to the Stream page > click the analytics tab | should show the correct data that gathered on the specific live event | --- |
