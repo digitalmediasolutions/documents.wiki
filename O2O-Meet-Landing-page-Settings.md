@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | This tab contains a settings in which the organizer can customize what people can see on the landing page.  | Inside the Custom tab on the stream page > click the page settings tab and enable and disable those area that you want to shown on the stream landing page | if the setting is enable it will appear on the stream landing page, and if disable it will not be shown | --- |
