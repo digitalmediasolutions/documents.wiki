@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | This section showcase the list of agenda that are added on the stream, it has a column which are separated by Name, start and ends at, participants and actions | Go to the Stream page > click the Schedule tab | should show the list of agenda that are already added. | --- |
