@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/DqLM7gM4Z6 | This tab allows the organizer to add participants who can able to be part of the Room. User can decide as well what role the participants will be, it can be a moderator or speaker. participants that was added allows access to the backstage Room | Go to the Room page > click the participants tab > Only 15 participants can able to add here. | user can able to add participants and see all the list of participants added on this tab | --- |
