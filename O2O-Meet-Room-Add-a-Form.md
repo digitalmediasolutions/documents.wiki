@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/DqLM7gM4Z6 | Build and attach forms to request information and potential leads from your audience. The form can be showcased on the Room room when it is live | Go to the Room page > click the Form tab > open the Attach a form > click the dropdown > Select from the list of custom forms you've created | a pop up will appear, option will came from those forms that are uploaded on the attachment page | --- |
