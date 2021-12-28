@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/meetings/JMray26W2b | This button is to control if the user or organizer want to Join the Meetings. once click it will open the Meetings stage | this button is found inside the Meetings page info > click the button to join the Meetings | User will redirect to join the other participants on the meeting stage | --- |
