@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | This section showcase the list of sponsors that are added on the stream, it has a column which are separated by Image, Name, Tier, Link and actions | Go to the Stream page > click the Sponsor tab | list section and adding sponsor should be visible on this tab. proper data should appear on the proper column | --- |
