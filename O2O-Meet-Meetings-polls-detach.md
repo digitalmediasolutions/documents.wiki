@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/meetings/JMray26W2b | This action is an option for the organizer to detach or remove the attached polls on the meetings | Go to the meetings page > click the polls tab > the Action button on the right side of the list. > Click detach | polls should be remove on the list and detached from the meetings | --- |
