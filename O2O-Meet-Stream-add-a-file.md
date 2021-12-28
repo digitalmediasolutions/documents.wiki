@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | to share the files with the audience, File should be uploaded 1st from the organizers device. the file uploaded can be shown to the audience during the live stream | Go to the Stream page > click the polls tab > open the add a file > drop and drag or select the file from your device | file should be uploaded successfully and added on the file list | --- |
