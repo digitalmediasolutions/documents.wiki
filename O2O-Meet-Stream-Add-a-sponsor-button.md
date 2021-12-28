@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | Add event sponsors here and bring more visibility to your biggest supporters. This will be visible on the stream landing page | Go to the Stream page > click the Sponsor tab > open the Add a sponsor button >  do add those necessary fields like the Tier of the sponsor, Image and link | the pop up will appear to fill up those details. added info should save properly and will appear on the stream landing page | --- |
