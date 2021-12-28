@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | This tab showcase those attached videos that are added to be played on the stream. on this tab, the organizer can add a video and see the list of the video attached | Go to the Stream page > click the Video tab | all the videos attached should appear on this tab | --- |
