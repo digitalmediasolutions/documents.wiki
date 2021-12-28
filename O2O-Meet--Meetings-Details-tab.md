@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/meetings/JMray26W2b | This tab is the default tab on the Meetings page, this tab showcase the details that was added on creating the Meetings on the 1st section. on the 2nd section is showcase the quick links and QR code to access the Meetings. | Go to the Meetings page > click the Details tab | should show the main details of the Meetings created. Landing page links and QR code should be working and visible | --- |
