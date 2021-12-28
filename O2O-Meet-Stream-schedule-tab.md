@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | This tab showcase those schedule or agenda that will be happening on the stream. this tab is where you can add those schedule and show you those that are added. Once added those agenda will appear on the stream landing page | Go to the Stream page > click the Schedule tab | should show the list of agenda that are already added. | --- |
