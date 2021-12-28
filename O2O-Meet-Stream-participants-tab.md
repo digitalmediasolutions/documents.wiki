@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | This tab allows the organizer to add participants who can able to be part of the stream. User can decide as well what role the participants will be, it can be a moderator or speaker. participants that was added allows access to the backstage stream | Go to the Stream page > click the participants tab > Only 15 participants can able to add here. | user can able to add participants and see all the list of participants added on this tab | --- |
