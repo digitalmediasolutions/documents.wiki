@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/meetings/JMray26W2b | Create and attach interactive polls to gain valuable insights from your audience. This can be shown on the meetings once it is live | Go to the meetings page > click the polls tab > open the Attach a poll > click the dropdown > Select from the list of polls you've created | a pop up will appear, option will came from those polls that are uploaded on the attachment page | --- |
