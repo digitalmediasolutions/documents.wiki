@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/DqLM7gM4Z6 | This section showcase the participants added on the tab. they are separated by columns which are Image, name, email, type, designation and actions | Go to the Room page > click the participants tab > list section will appear defaultly | all list of participants should be shown on this page | --- |
