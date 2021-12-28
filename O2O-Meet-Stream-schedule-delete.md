@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | this actions is for the organizer to remove the added agenda | Go to the Stream page > click the Schedule tab > the Action button on the right side of the list. > Click to see the options > Click Delete | added agenda will be deleted on the list and remove on the account permanently | --- |
