@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/meetings/JMray26W2b | this action shows those form submissions. Once chosen it will transfer to the View submission page, in which all the submission can be downloaded | Go to the Meeting page > click the forms tab > the Action button on the right side of the list. > View Submissions | this will open the view submission page to view the submission reports | --- |
