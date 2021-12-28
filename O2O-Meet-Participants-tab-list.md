@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | This section showcase the participants added on the tab. they are separated by columns which are Image, name, email, type, designation and actions | Go to the Stream page > click the participants tab > list section will appear deafaultly | all list of participants should be shown on this page | --- |
