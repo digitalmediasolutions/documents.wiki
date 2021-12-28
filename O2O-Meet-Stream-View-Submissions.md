@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | this action shows those form submissions. Once chosen it will transfer to the View submission page, in which all the submission can be downloaded | Go to the Stream page > click the forms tab > the Action button on the right side of the list. > View Submissions | this will open the view submission page to view the submission reports | --- |
