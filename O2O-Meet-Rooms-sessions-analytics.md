@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/DqLM7gM4Z6 | This action shows the summary of the session analytics. it will provide analytic reports of the live session. This page contains different sections that have all the data records of the live session | Go to the Rooms page > click the previous sessions tab > the Action button on the right side of the list. > Click view sessions to open the session analytics page | all data that will be shown should be correct and will came from the live session happened | --- |
