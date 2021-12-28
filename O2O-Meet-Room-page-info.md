@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/JzYxnlj29v | This page showcase the room details link. controls and customization that can be done on it. each tab has different functionality | to view the page, Log in to your account > go on the side menu > click room > Click the name or title of the created room on the list > then it will redirect to the room page | room page will open and users can able to see the controls and details of the it | --- |
