@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | This tab is where the User can upload or display images on the stream landing page | Inside the Custom tab on the stream page > click the gallery tab and upload images from your device | uploaded image will be seen on the stream landing page on the gallery sections | --- |
