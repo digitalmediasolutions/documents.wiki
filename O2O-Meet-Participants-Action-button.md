@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | this button showcase those option what action can be done on the participants. it can view the participants details, edit, resend the invite or send an invite to the added participants to join | Go to the Stream page > click the participants tab > click the Action button on the right side column of the list | corresponding action should happen once an action was chosen | --- |
