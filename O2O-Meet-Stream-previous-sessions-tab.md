@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | This tab showcase those previous sessions that are collected during the live stream. sessions are divided once the live stream are paused | Go to the Stream page > click the previous session tab | should show the list of previous sessions that happened during the live stream | --- |
