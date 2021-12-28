@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/DqLM7gM4Z6 | This action is an option for the organizer to detach or remove the attached form on the Room | Go to the Room page > click the forms tab > the Action button on the right side of the list. > Click detach | forms should be remove on the list and detached from the Room | --- |
