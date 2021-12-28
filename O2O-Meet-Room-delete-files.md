@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/DqLM7gM4Z6 | this action will delete and remove the file permanently on the account | Go to the Room page > click the files tab > the Action button on the right side of the list. > Click Delete file | files will be removed on the list and deleted on the account permanently | --- |
