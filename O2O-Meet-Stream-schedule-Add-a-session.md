@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ | Create and set up your sessions here to attach them into multiple channels and allow cross channel navigation. Add the participants on each session created as well the date and time of it. | Go to the Stream page > click the Schedule tab > open the Add a Session button |  a pop up will appear to fill up and create the agenda. added details should save successfully and will appear on the landing page | --- |
