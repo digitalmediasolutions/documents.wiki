@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/meetings/JMray26W2b | This button allows the user or organizer to edit those main information of the Meetings. This will transfer them to the Meetings Edit page | this button is found inside the Meetings page info > click the button to Edit the Meetings info | it will redirect to the edit page to adjust the field content | --- |
