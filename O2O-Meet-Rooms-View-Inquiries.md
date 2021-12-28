@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/rooms/DqLM7gM4Z6 | this action will show all those inquiries that are sent on a certain product. it will transfer to another page to view the records | Go to the Rooms page > click the product tab > the Action button on the right side of the list. > Click View Inquiries | will able to view all the records of the inquiries receive on the specific product | --- |
