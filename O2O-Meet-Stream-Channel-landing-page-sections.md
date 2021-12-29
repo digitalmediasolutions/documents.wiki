@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/s/04pgMb5xbQ | Landing page are divided into several sections. Those sections are showcasing each tab and details that the user or organizer added on their admin account. | check all the details added from the admin account to the landing page | all the details and info added will shown on proper sections | --- |
