@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/m/JMray26W2b | Another option to sign in is to use the OTP method. This method allows the users to sign in using a generated code that will be sent to the users email. This option will work only for those already registered users | click the OTP tab on the sign in box. enter the full name and email add and click request code button. | User should receive the code on their email to use to sign in to the event | --- |
