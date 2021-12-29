@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/s/04pgMb5xbQ | This sign in method will only appear if the admin enable this on the stream page settings. once a viewers sign in anonymously. their data will remain anonymous and not collected by the system. | to sign in anonymously, click the anonymous tab and click the Enter button. | user will sign in anonymously on the sign in page | --- |
