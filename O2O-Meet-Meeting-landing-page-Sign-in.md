@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/m/JMray26W2b | before the viewers participate on the Meeting stage, they need 1st to have their own o2o meet account. if they already have an account they can just enter their credentials. | if already have an account, enter the o2o meet credentials. if not sign up or use google account to sign in. | all viewers needs to sign in to enter the live Meeting | --- |
