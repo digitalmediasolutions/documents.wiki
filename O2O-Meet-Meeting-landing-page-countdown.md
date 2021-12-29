@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/m/JMray26W2b | This countdown will based on when will the live Meeting session will starts, on this section, viewers can as well add the live Meeting on their calendar | to set the countdown timer, it needs to be updated or adjusted on the admin user account | Timer should provide proper timing until the live event happens | --- |
