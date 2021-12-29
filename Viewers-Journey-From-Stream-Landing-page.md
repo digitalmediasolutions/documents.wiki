@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/s/jZAJwOMJMl | This journey allows the viewers to watch directly from o2o meet coming from its landing page. Only users that can watch needs to sign in or sign up on their o2o meet account to enter the live stream | if an existing user, simply login their credentials on the sign in box. if a new user, click register button or sign up to create an o2o meet account | When log in, participants can able to what the session once it is live | --- |
