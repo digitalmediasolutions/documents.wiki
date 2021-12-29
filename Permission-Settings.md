@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This appears depends on the internet browser that's been used. This is mandatory for o2o meet to allow them to use the camera and microphone | This is a pop up which appear on the left top corner of the browser. Click the Allow button to confirm. | this will allow the o2o meet site to use your camera and microphone when accessing the site | --- |
