@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/s/04pgMb5xbQ | This page shows all those stream information that where added on the organizer account of o2o meet. Form date and time of the live stream up to the images that was uploaded will be seen here | the link to the landing page will be sent by the organizer or will be shared thru email or website. from the Organizer o2o meet account be sure to enable the customize landing page to add or showcase the stream details | all those details added from the admin account will be viewed here | --- |
