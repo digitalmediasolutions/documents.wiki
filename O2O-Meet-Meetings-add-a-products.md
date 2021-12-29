@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/meetings/JMray26W2b | this button is to attach products and allow your audience inquire and shop while the live Meetings is ongoing. | Go to the Meetings page > click the products tab > open the add a product > click the dropdown > Select from the list of products you've created | products will be added successfully and will appear on the list as well on the live Meetings | --- |
