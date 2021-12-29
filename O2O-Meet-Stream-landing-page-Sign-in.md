@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/s/04pgMb5xbQ | before the viewers participate on the stream stage, they need 1st to have their own o2o meet account. if they already have an account they can just enter their credentials. If the anonymous mode is enabled the viewers can sign in anonymously on the live stream | if already have an account, enter the o2o meet credentials. if not sign up or use google account to sign in. To log in anonymously click the Anonymous tab, just add the email | all viewers needs to sign in to enter the live stream | --- |
