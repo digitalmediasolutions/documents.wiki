@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This Chat type are those messages that was sent/received by all Host on the public chat box. this will be seen by all attendees on the stream | Go on the Chat box and on the top click Public | will show all the public messages that was sent by all attendees | --- |
