@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This is where the live stream happen, Host can able to see the live happenings during the session as well they can interact with participants on the stream platform. Host can also control all the happening on the live stream here | Host can able to access their stream stage via their o2o meet account. They need to click start and join the stream that was created | all controls and info will be viewable by the host on this platform | --- |
