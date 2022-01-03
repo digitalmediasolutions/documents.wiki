@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This will show all the list of attendees that raised their hand during the live stream, host can able to decide if they want to accept the attendees | this will be seen on the left side menu of the stream stage, click Raise Hand to open > select an attendees to accept | Attendee will be accepted and participants can able to catch the attention of the speaker or host | --- |
