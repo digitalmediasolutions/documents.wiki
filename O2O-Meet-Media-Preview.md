@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | this action allows the host to review the attached video before they push it on stream | on the media tab > select the video and click the 3 dotted action button > click preview to do the action | a pop up will appear on the right side corner of the screen which will play the video attached | --- |
