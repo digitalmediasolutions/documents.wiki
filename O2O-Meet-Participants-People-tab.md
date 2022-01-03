@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live?mode=credential | This tab will showcase all the list of participants/attendees and speakers/host that are inside the stream stage | this will be seen on the left side menu of the stream stage, click to open the people list and to select which type of attendees to appear | this will show all the list of people attending the stream | --- |
