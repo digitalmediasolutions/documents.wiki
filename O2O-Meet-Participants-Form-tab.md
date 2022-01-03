@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live?mode=credential | This tab will showcase all the forms that are pushed by the host on the stream. Participants can able to get back to view and fill up the form if needed | this will be seen on the left side menu of the stream stage, click to open the Form to open the list | this will show all the list of the form that are attached on the stream | --- |
