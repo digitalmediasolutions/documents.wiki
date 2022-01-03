@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This icon on the stream stage will show the stream link and QR code to be shared or invite by the host to other attendees | this will be seen on the top left of the screen. click to view the link and QR code | this will show the correct stream link and QR code | --- |
