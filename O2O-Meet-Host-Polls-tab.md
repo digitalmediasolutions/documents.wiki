@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This tab showcase all the polls the organizer attached on the stream. Organizer can also do different actions to showcase it to the viewers | this will be seen on the left side menu of the stream stage, click to open the polls list and to select which type of action to be done on each polls | list of polls that are attached will be visible also, actions that are selected will be implemented | --- |
