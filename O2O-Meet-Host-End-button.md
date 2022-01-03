@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This button is used by the host to end the stream. Once ended it will logout all the audience on the stream | This button is located on the below right side part of the host main screen. click to do the action | this will end the stream and log out the host and audience | --- |
