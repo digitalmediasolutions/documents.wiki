@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live?mode=credential | This button is used by the participants to Raise their hand during the session. The host or speaker can noticed the participants and able to join on the live stage | on the below part of the stream screen this button is located, Click to raise the hand and get noticed by the speaker | once click this will notify the speaker on their end | --- |
