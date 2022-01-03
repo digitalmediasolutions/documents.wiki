@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This tab showcase all the media/videos the organizer attached on the stream. Organizer can able to push the recorded video on the stream for the viewers can watch it | this will be seen on the left side menu of the stream stage, click to open the media list and to select which type of action to be done on each | list of media that are attached will be visible also, actions that are selected will be implemented | --- |
