@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | Chat tab is for the Host to send messages to the public, to a Direct message to another participants or chat with the speaker while inside the stream stage | this will be seen on the left side menu of the stream stage, click to open the chat box and to select which type of chat box to appear | all messages received and sent should be visible on this chat box | --- |
