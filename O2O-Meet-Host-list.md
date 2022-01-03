@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | this people selection will only show the list of host and speakers on the live stream. Host can make action to put the speaker on stage and make them as presenter | Go to people tab, on the top click the people selection Host | this will show the host and speaker list that are already joined the stream | --- |
