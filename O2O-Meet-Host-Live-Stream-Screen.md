@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This area appears the cover banner and also the happenings of the live stream. what happening on the host screen will appear to all participants that are watching | this can be seen inside the stream stage once the Host is inside the stage | Host can able to see this area on what will played on the participants screen | --- |
