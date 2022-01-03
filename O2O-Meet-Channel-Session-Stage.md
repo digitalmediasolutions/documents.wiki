@@ -5,7 +5,7 @@
   * [Camera and Microphone Set up](https://github.com/digitalmediasolutions/documents/wiki/Camera-and-Microphone-Set-up)
 
 
-* [O2O Meet Participants Stream Stage View](https://github.com/digitalmediasolutions/documents/wiki/O2O-Meet-Participants-Stream-Stage-View)
+*[O2O Meet Participants Stream Stage View](https://github.com/digitalmediasolutions/documents/wiki/O2O-Meet-Participants-Stream-Stage-View)
   * [O2O Meet Participants Stream View Info](https://github.com/digitalmediasolutions/documents/wiki/O2O-Meet-Participants-Stream-View-Info)
   * [O2O Meet Participants Live Stream Screen](https://github.com/digitalmediasolutions/documents/wiki/O2O-Meet-Participants-Live-Stream-Screen)
   * [O2O Meet Participants Information Icon](https://github.com/digitalmediasolutions/documents/wiki/O2O-Meet-Participants-Information-Icon)
