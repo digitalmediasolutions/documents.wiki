@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | this is an action of the host which can make the speaker push to stage. once the speaker is on stage, it will be live as well on audience view | Go to people tab, on the top click the people selection Host > Select the speaker to do the action and click the 3 dotted button > Click Add to stage | Speaker will be push to stage and become live | --- |
