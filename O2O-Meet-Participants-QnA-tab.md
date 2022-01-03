@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live?mode=credential | This tab shows all the Q n A or Question and Answers session of the live stream. Participants can create as well an own question on this tab | this will be seen on the left side menu of the stream stage, click QnA to open | This will show all the list of questions sent during the stream | --- |
