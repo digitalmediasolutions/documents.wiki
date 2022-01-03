@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This action allows the host to highlight the Product to the main screen so everyone watching will able to see the Product | go to Product tab > select the Product and click the 3 dotted action button > choose Highlight do the action | Product will appear on the main screen | --- |
