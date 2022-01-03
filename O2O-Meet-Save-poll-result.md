@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This action allows the Host to save the poll result once done. also the result can be shared thru public chat for the viewers can see the result as well | Once the poll is done, result will appear > choose save result | result will be saved on host account and can able to share it with the participants | --- |
