@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | this people selection will only show the list of viewers or participants on the live stream. Host can make action to send message or kick the participants at the stream | Go to people tab, on the top click the people selection Attendees | this will show all the participants that are already in the stream | --- |
