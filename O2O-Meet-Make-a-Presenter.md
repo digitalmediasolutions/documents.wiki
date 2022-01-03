@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This action will allow the host to make the moderator or speaker to be the presenter on the stage while the other speaker is live | Go to people tab, on the top click the people selection Host > Select the speaker to do the action and click the 3 dotted button  > Click Make a presenter | Speaker will be push to stage as a presenter and become live | --- |
