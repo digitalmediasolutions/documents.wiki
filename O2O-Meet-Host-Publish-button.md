@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This is used by the host to publish their live stream to other channels like YouTube or  via custom RTMP | Click the button to see the dropdown and option on where to publish the stream | live stream will be published on the selected platforms | --- |
