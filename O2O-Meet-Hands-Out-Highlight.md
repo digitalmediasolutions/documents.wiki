@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This allows the host to showcase the hands out or file to the viewers on their main screen | on the Hands Out tab > choose the file and click the 3 dotted action button > Click Highlight to do the action | the file will be appearing on the main screen stage | --- |
