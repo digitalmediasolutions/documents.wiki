@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This button currently allows the Host to change the Cover banner which appears on the live screen if nothin yet is on stage | Click the icon and the pop up will show to change the cover image, upload an image from your device and save to apply the changes | a pop up will appear and the image will apply automatically once changed | --- |
