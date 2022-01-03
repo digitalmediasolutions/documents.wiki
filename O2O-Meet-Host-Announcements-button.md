@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This is used by the host to send announcement during the live stream. The announcement will appear on the participants screen while watching the live stream for them to catch their attention | click the button then a pop up will appear. fill up the fields according to the information that you want to show. choose also in which audience you want the announcement to appear | once created and confirm it will appear instantly on the chosen audience | --- |
