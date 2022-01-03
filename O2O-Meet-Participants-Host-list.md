@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live?mode=credential | this people selection will only show the list of host and speakers on the live stream | Go to people tab, on the top click the people selection Host | this will show the host and speaker list that are already joined the stream | --- |
