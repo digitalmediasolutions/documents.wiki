@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This action allows the host to push the Product to the public chat so everyone on the stream can view it on their chat box | go to Product tab > select the Product and click the 3 dotted action button > choose push to chat to do the action | Product will be push to public chat box | --- |
