@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | this action allows the host to push the video attached to the live stream for the participants can able to view it as well on their screen | on the media tab > select the video and click the 3 dotted action button > click push to stream to do the action | Video will be played on the main screen of the audience | --- |
