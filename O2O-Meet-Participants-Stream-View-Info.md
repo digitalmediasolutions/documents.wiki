@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live?mode=credential | This is where the live stream happen, Participants can able to watch the live happenings during the session as well they can interact with other participants and speakers of the sessions | If the sign in process is done, it will redirect on the stage view of the stream | participants can able to view the live stage stream | --- |
