@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live?mode=credential | this tab shows all the available product that the host or speakers are presenting on the live stream. Participants can able to see the full view of the products and send an inquiry | this will be seen on the left side menu of the stream stage, click Products to open | this will show all the list of products that are attached on the stream | --- |
