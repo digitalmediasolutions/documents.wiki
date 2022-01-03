@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This tab shows all the files that are uploaded by the speaker or host before the live stream starts. mostly the brochures or stream agenda are seen here. Participants can able to download it on their end | this will be seen on the left side menu of the stream stage, click Hands Out to open | This will show those files that the organizer added on the stream | --- |
