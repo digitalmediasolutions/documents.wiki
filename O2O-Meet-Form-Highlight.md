@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This action allows the host to highlight the Form to the main screen so everyone watching will able to see the form | go to form tab > select the form and click the 3 dotted action button > choose Highlight do the action | form will appear on the main screen | --- |
