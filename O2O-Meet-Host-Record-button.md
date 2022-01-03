@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This allows the Host to Record the Live stream or session. once the Stream is recorded it will be saved on the Host o2o meet account | Click the button (red) on the top right side of the screen , Once click it will start recording the session | session will be recorded and save successfully on the recording page of the host account | --- |
