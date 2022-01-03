@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live?mode=credential | This button is used for sending reactions on the live happenings on the stream | on the below part of the stream screen this button is located, Click to send your reaction on the topic | different emojis will be sent to the speaker during the stream | --- |
