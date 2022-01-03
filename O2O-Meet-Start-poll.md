@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This action allows the host to start the attached poll to the viewers. Once started the poll will appear on viewers main screen for them to choose their answer. poll result will be seen on host end real time | go on the polls tab > select the polls and click the 3 dotted action button > choose start poll | poll will start and will appear on the viewers screen | --- |
