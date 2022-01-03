@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This button is used by the host to share its screen to the audience | This button is located on the below part of the host main screen. click to do the action | Host can select on what part of the screen the host can share. screen will be shared to the viewers | --- |
