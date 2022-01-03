@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This setup box will appear once the permission is allowed. user needs to set up which camera or microphone they want to use on the live sessions or stage | click the dropdown selection and choose what camera or microphone to use when inside the stage | selected camera and microphone will be used inside the stage | --- |
