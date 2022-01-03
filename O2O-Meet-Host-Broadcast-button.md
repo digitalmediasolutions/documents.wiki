@@ -1,0 +1,3 @@
+| URL| Business Rules/Logic | Use Cases | Expected | TC |
+| --- | --- | --- | --- | --- | 
+| https://app.o2omeet.com/streams/04pgMb5xbQ/session/live | This button is used by the host to broadcast or to start the live stream. Once clicked it will propagate to all embedded site and also viewers can now enter the live stream | click the broadcast button (green), once click it will have a countdown to 5 before it become live. Once live the button will turn to red. Click again to stop the live stream | Once broadcast the stream will be live and can be seen on embedded sites and viewers can join | --- |
